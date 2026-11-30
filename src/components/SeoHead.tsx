@@ -1,5 +1,5 @@
-import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
+import { Head } from "vite-react-ssg";
 import { getSeoForPath, SITE_URL, SEO_DEFAULTS } from "@/config/seo";
 
 interface SeoHeadProps {
@@ -30,63 +30,26 @@ export function SeoHead({
   const canonicalUrl = canonical ?? `${SITE_URL}${location.pathname.replace(/\/$/, "") || ""}`;
   const image = ogImage ?? SEO_DEFAULTS.ogImage;
 
-  useEffect(() => {
-    document.title = finalTitle;
-    const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) metaDesc.setAttribute("content", finalDescription);
-  }, [finalTitle, finalDescription]);
-
-  useEffect(() => {
-    const linkCanonical = document.querySelector('link[rel="canonical"]');
-    if (linkCanonical) linkCanonical.setAttribute("href", canonicalUrl);
-  }, [canonicalUrl]);
-
-  useEffect(() => {
-    let robots = document.querySelector('meta[name="robots"]');
-    if (noindex) {
-      if (!robots) {
-        robots = document.createElement("meta");
-        robots.setAttribute("name", "robots");
-        document.head.appendChild(robots);
-      }
-      robots.setAttribute("content", "noindex,nofollow");
-    } else if (robots) {
-      robots.remove();
-    }
-  }, [noindex]);
-
-  useEffect(() => {
-    const set = (rel: "prev" | "next", href?: string) => {
-      let link = document.querySelector<HTMLLinkElement>(`link[rel="${rel}"]`);
-      if (href) {
-        if (!link) {
-          link = document.createElement("link");
-          link.setAttribute("rel", rel);
-          document.head.appendChild(link);
-        }
-        link.setAttribute("href", href);
-      } else if (link) {
-        link.remove();
-      }
-    };
-    set("prev", prevUrl);
-    set("next", nextUrl);
-    return () => {
-      set("prev", undefined);
-      set("next", undefined);
-    };
-  }, [prevUrl, nextUrl]);
-
   return (
-    <>
-      {jsonLd && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(Array.isArray(jsonLd) ? jsonLd : jsonLd),
-          }}
-        />
-      )}
-    </>
+    <Head>
+      <title>{finalTitle}</title>
+      <meta name="description" content={finalDescription} />
+      <link rel="canonical" href={canonicalUrl} />
+      <meta property="og:title" content={finalTitle} />
+      <meta property="og:description" content={finalDescription} />
+      <meta property="og:url" content={canonicalUrl} />
+      <meta property="og:image" content={image} />
+      <meta name="twitter:title" content={finalTitle} />
+      <meta name="twitter:description" content={finalDescription} />
+      <meta name="twitter:image" content={image} />
+      {noindex ? <meta name="robots" content="noindex,nofollow" /> : null}
+      {prevUrl ? <link rel="prev" href={prevUrl} /> : null}
+      {nextUrl ? <link rel="next" href={nextUrl} /> : null}
+      {jsonLd ? (
+        <script type="application/ld+json">
+          {JSON.stringify(Array.isArray(jsonLd) ? jsonLd : jsonLd)}
+        </script>
+      ) : null}
+    </Head>
   );
 }
