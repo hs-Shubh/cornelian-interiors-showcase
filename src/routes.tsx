@@ -62,6 +62,8 @@ export const routes: RouteRecord[] = [
           { path: "contact", lazy: page(() => import("./pages/Contact")) },
           { path: "privacy", lazy: page(() => import("./pages/Privacy")) },
           { path: "thank-you", lazy: page(() => import("./pages/ThankYou")) },
+          // Built as a page of its own, so the host can answer a missing address with it and a 404.
+          { path: "404", lazy: page(() => import("./pages/NotFound")) },
           { path: "*", lazy: page(() => import("./pages/NotFound")) },
         ],
       },
