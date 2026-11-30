@@ -5,6 +5,13 @@ import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
+  // Each page is rendered to real HTML during the build. The addresses that carry a slug, such as a
+  // project or an article, are listed by getStaticPaths in src/routes.tsx from the site's own data.
+  ssgOptions: {
+    script: "async",
+    dirStyle: "nested",
+  },
+
   server: {
     host: "::",
     port: 8080,
