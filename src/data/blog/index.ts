@@ -1,16 +1,25 @@
 import type { BlogPost } from "./types";
 import { hardWaterNoidaInteriors } from "./posts/hard-water-noida-interiors";
 import { noidaDustAirQualityInteriors } from "./posts/noida-dust-air-quality-interiors";
+import generated from "./generated.json";
+import { rowToPost, type Row } from "./fromDatabase";
 
 export * from "./types";
 export { categories, getCategoryBySlug } from "./categories";
 export { authors, getAuthorBySlug, FOUNDER } from "./author";
 
+const written: BlogPost[] = [hardWaterNoidaInteriors, noidaDustAirQualityInteriors];
+
+// Posts kept in the database are read once while the site is being built, so they ship inside the page
+// like the ones written here. A post written here always wins over one with the same address.
+const fromDb = (generated as Row[])
+  .map(rowToPost)
+  .filter((p) => !written.some((w) => w.slug === p.slug));
+
 /** Published posts, newest first. Only complete, marker-free articles ship. */
-export const posts: BlogPost[] = [
-  hardWaterNoidaInteriors,
-  noidaDustAirQualityInteriors,
-].sort((a, b) => (a.datePublished < b.datePublished ? 1 : -1));
+export const posts: BlogPost[] = [...written, ...fromDb].sort((a, b) =>
+  a.datePublished < b.datePublished ? 1 : -1,
+);
 
 export const POSTS_PER_PAGE = 12;
 
