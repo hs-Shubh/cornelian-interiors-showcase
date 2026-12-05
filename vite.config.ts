@@ -1,3 +1,4 @@
+import prerender from "@prerenderer/rollup-plugin";
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react-swc";
 import fs from "fs";
@@ -24,7 +25,41 @@ export default defineConfig(({ mode }) => ({
     host: "::",
     port: 8080,
   },
-  plugins: [react(), mode === "development" && componentTagger()].filter(Boolean),
+  plugins: [react(), mode === "development" && componentTagger(),
+    prerender({
+      routes: [
+        "/",
+        "/about",
+        "/blog",
+        "/blog/author/vikas-cornelian",
+        "/blog/category/art-and-finishes",
+        "/blog/category/building-for-noida",
+        "/blog/category/materials-specification",
+        "/blog/category/process-paperwork",
+        "/blog/category/rooms-detailing",
+        "/blog/hard-water-noida-interiors",
+        "/blog/noida-dust-air-quality-interiors",
+        "/chiitra",
+        "/contact",
+        "/custom-furniture",
+        "/design-studio",
+        "/privacy",
+        "/projects",
+        "/projects/mahagun-mezzaria-1",
+        "/projects/mahagun-mezzaria-2",
+        "/projects/parx-laureate",
+        "/services",
+        "/showcase",
+      ],
+      renderer: "@prerenderer/renderer-puppeteer",
+      rendererOptions: {
+        // Wait for the app to draw the page, then save the HTML it produced.
+        renderAfterTime: 2000,
+        maxConcurrentRoutes: 2,
+        launchOptions: { args: ["--no-sandbox", "--disable-dev-shm-usage"] },
+      },
+    }),
+  ].filter(Boolean),
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
