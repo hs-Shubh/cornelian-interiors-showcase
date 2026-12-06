@@ -7,7 +7,14 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const SITE = (process.env.VITE_SITE_URL ?? "https://www.cornelianinteriors.com").replace(/\/$/, "");
+// The one address the site calls its own, taken from src/config/seo.ts, which is what every canonical
+// link on the site uses. Reading it from there keeps the sitemap on the same address as the pages: the
+// other spelling redirects, and a sitemap full of redirects is a sitemap search engines half trust.
+const SITE = (() => {
+  const seo = join(ROOT, "src", "config", "seo.ts");
+  const found = existsSync(seo) ? readFileSync(seo, "utf8").match(/SITE_URL\s*=\s*"([^"]+)"/) : null;
+  return (found?.[1] ?? "https://www.cornelianinteriors.com").replace(/\/$/, "");
+})();
 const today = new Date().toISOString().slice(0, 10);
 
 /** Slugs written as `slug: "..."` in one of the site's data files. */
