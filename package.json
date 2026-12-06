@@ -9,7 +9,7 @@
     "build:dev": "vite-react-ssg build --mode development",
     "lint": "eslint .",
     "preview": "vite preview",
-    "prebuild": "node scripts/fetch-db-posts.mjs"
+    "prebuild": "node scripts/fetch-db-posts.mjs && node scripts/build-sitemap.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",
