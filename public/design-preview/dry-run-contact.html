@@ -1,0 +1,1491 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Cornelian Executive Interiors | Noida</title>
+<style>*,*::before,*::after{box-sizing:border-box}
+body{margin:0}
+img,svg,video{max-width:100%;height:auto;display:block}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
+}
+.cei-nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #eee9e3;
+  color: #1d1611;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  border-bottom: 1px solid #d9d1c7;
+  animation: cei-nav-in 0.6s ease-out both;
+}
+@keyframes cei-nav-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.cei-nav *,
+.cei-nav *::before,
+.cei-nav *::after {
+  box-sizing: border-box;
+}
+.cei-nav__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 28px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  transition: padding 0.3s ease;
+}
+.cei-nav__brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #1d1611;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.cei-nav__logo {
+  display: block;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  transition: width 0.3s ease, height 0.3s ease;
+}
+.cei-nav__title {
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  font-size: 1.5rem;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  color: #1d1611;
+}
+.cei-nav__links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.cei-nav__link {
+  display: inline-block;
+  padding: 6px 0;
+  color: #1d1611;
+  text-decoration: none;
+  font-size: 0.875rem;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.25s ease;
+}
+.cei-nav__link:hover,
+.cei-nav__link:focus-visible {
+  border-bottom-color: #1d1611;
+}
+.cei-nav__link[aria-current="page"] {
+  border-bottom-color: #d4632b;
+}
+.cei-nav__link:focus-visible,
+.cei-nav__brand:focus-visible,
+.cei-nav__cta:focus-visible,
+.cei-nav__toggle-label:focus-within {
+  outline: 2px solid #1d1611;
+  outline-offset: 4px;
+}
+.cei-nav__cta {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #1d1611;
+  color: #eee9e3;
+  text-decoration: none;
+  font-size: 0.8125rem;
+  letter-spacing: 0.06em;
+  transition: background 0.25s ease;
+}
+.cei-nav__cta:hover {
+  background: #000000;
+}
+.cei-nav__check {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+  width: 1px;
+  height: 1px;
+}
+.cei-nav__toggle-label {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 4px;
+  cursor: pointer;
+  color: #1d1611;
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.cei-nav__toggle-close {
+  display: none;
+}
+.cei-nav__panel {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.cei-nav--scrolled .cei-nav__inner {
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+.cei-nav--scrolled .cei-nav__logo {
+  width: 36px;
+  height: 36px;
+}
+@supports (animation-timeline: scroll()) {
+  .cei-nav__inner {
+    animation: cei-nav-shrink linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 120px;
+  }
+  .cei-nav__logo {
+    animation: cei-nav-logo linear both;
+    animation-timeline: scroll(root);
+    animation-range: 0 120px;
+  }
+}
+@keyframes cei-nav-shrink {
+  to { padding-top: 12px; padding-bottom: 12px; }
+}
+@keyframes cei-nav-logo {
+  to { width: 36px; height: 36px; }
+}
+@media (max-width: 1080px) {
+  .cei-nav__inner {
+    padding: 16px 24px;
+  }
+  .cei-nav__toggle-label {
+    display: inline-flex;
+  }
+  .cei-nav__panel {
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    background: #1d1611;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 40px;
+    padding: 96px 32px 48px;
+    overflow-y: auto;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.35s ease, visibility 0.35s ease;
+  }
+  .cei-nav__check:checked ~ .cei-nav__panel {
+    visibility: visible;
+    opacity: 1;
+  }
+  .cei-nav__links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+  .cei-nav__link {
+    color: #eee9e3;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 2rem;
+    letter-spacing: 0;
+  }
+  .cei-nav__link:hover,
+  .cei-nav__link:focus-visible {
+    border-bottom-color: #eee9e3;
+  }
+  .cei-nav__link:focus-visible,
+  .cei-nav__cta:focus-visible {
+    outline-color: #eee9e3;
+  }
+  .cei-nav__cta {
+    background: #eee9e3;
+    color: #1d1611;
+    padding: 16px 28px;
+  }
+  .cei-nav__cta:hover {
+    background: #ede7de;
+  }
+  .cei-nav__toggle-label {
+    position: relative;
+    z-index: 70;
+  }
+  .cei-nav__check:checked ~ .cei-nav__toggle-label {
+    color: #eee9e3;
+  }
+  .cei-nav__check:checked ~ .cei-nav__toggle-label .cei-nav__toggle-open {
+    display: none;
+  }
+  .cei-nav__check:checked ~ .cei-nav__toggle-label .cei-nav__toggle-close {
+    display: inline;
+  }
+  .cei-nav__check:focus-visible ~ .cei-nav__toggle-label {
+    outline: 2px solid #1d1611;
+    outline-offset: 4px;
+  }
+  .cei-nav__check:checked:focus-visible ~ .cei-nav__toggle-label {
+    outline-color: #eee9e3;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cei-nav,
+  .cei-nav__inner,
+  .cei-nav__logo,
+  .cei-nav__panel {
+    animation: none;
+    transition: none;
+  }
+}
+.corn-hero {
+  background: #eee9e3;
+  color: #1d1611;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  padding: 96px 48px;
+}
+.corn-hero__grid {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 80px;
+  align-items: center;
+}
+.corn-hero__text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  animation: corn-hero-soften 1.2s ease-out both;
+}
+.corn-hero__eyebrow {
+  margin: 0 0 32px;
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #1d1611;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.corn-hero__eyebrow::before {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 2px;
+  background: #d4632b;
+}
+.corn-hero__title {
+  margin: 0 0 32px;
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  font-size: clamp(2.75rem, 5.2vw, 4.75rem);
+  line-height: 1.04;
+  letter-spacing: -0.01em;
+  color: #1d1611;
+}
+.corn-hero__lead {
+  margin: 0 0 20px;
+  max-width: 34rem;
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #1d1611;
+}
+.corn-hero__support {
+  margin: 0 0 48px;
+  max-width: 34rem;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #1d1611;
+}
+.corn-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 32px;
+}
+.corn-hero__button {
+  display: inline-block;
+  padding: 18px 36px;
+  background: #1d1611;
+  color: #eee9e3;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  border-bottom: 3px solid #d4632b;
+  transition: background-color 0.4s ease;
+}
+.corn-hero__button:hover {
+  background: #000000;
+}
+.corn-hero__button:focus-visible,
+.corn-hero__link:focus-visible {
+  outline: 3px solid #1d1611;
+  outline-offset: 4px;
+}
+.corn-hero__link {
+  color: #1d1611;
+  font-size: 0.9375rem;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 1px;
+}
+.corn-hero__link:hover {
+  text-decoration-thickness: 2px;
+}
+.corn-hero__figure {
+  margin: 0;
+  background: #ede7de;
+}
+.corn-hero__photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+.corn-hero__caption {
+  margin: 0;
+  padding: 16px 20px;
+  background: #ede7de;
+  color: #1d1611;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+@keyframes corn-hero-soften {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .corn-hero__text { animation: none; }
+  .corn-hero__button { transition: none; }
+}
+@media (max-width: 860px) {
+  .corn-hero { padding: 56px 24px 64px; }
+  .corn-hero__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 48px;
+  }
+  .corn-hero__eyebrow { margin-bottom: 24px; }
+  .corn-hero__support { margin-bottom: 36px; }
+  .corn-hero__actions { gap: 24px; }
+}
+.contact_form {
+  background: #eee9e3;
+  color: #1d1611;
+  padding: 7rem 1.5rem;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+}
+.contact_form .contact_form__inner {
+  max-width: 44rem;
+  margin: 0 auto;
+}
+.contact_form .contact_form__title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  line-height: 1.1;
+  margin: 0 0 1.25rem;
+  color: #1d1611;
+}
+.contact_form .contact_form__intro {
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  margin: 0 0 3rem;
+  max-width: 34rem;
+  color: #1d1611;
+}
+.contact_form .contact_form__rule {
+  width: 3rem;
+  height: 2px;
+  background: #d4632b;
+  border: 0;
+  margin: 0 0 2rem;
+}
+.contact_form .contact_form__field {
+  margin: 0 0 2rem;
+}
+.contact_form .contact_form__label {
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin: 0 0 0.5rem;
+  color: #1d1611;
+}
+.contact_form .contact_form__hint {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 400;
+  margin: 0 0 0.5rem;
+  color: #1d1611;
+}
+.contact_form .contact_form__input,
+.contact_form .contact_form__textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  color: #000000;
+  background: #ffffff;
+  border: 1px solid #1d1611;
+  border-radius: 0;
+  padding: 1rem 1.125rem;
+  min-height: 3.5rem;
+}
+.contact_form .contact_form__textarea {
+  min-height: 9rem;
+  resize: vertical;
+}
+.contact_form .contact_form__input:focus,
+.contact_form .contact_form__textarea:focus {
+  outline: 3px solid #1d1611;
+  outline-offset: 2px;
+}
+.contact_form .contact_form__submit {
+  display: inline-block;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  background: #1d1611;
+  border: 1px solid #1d1611;
+  border-radius: 0;
+  padding: 1.125rem 2.5rem;
+  min-height: 3.5rem;
+  cursor: pointer;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+.contact_form .contact_form__submit:hover {
+  background: #000000;
+  color: #ffffff;
+}
+.contact_form .contact_form__submit:focus {
+  outline: 3px solid #1d1611;
+  outline-offset: 3px;
+}
+.contact_form .contact_form__alt {
+  margin: 2.5rem 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: #1d1611;
+}
+.contact_form .contact_form__alt a {
+  color: #1d1611;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.contact_form .contact_form__alt a:focus {
+  outline: 3px solid #1d1611;
+  outline-offset: 2px;
+}
+@media (max-width: 40rem) {
+  .contact_form {
+    padding: 4.5rem 1.25rem;
+  }
+  .contact_form .contact_form__submit {
+    width: 100%;
+  }
+}
+.map-locations {
+  background: #eee9e3;
+  color: #1d1611;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  padding: 7rem 1.5rem;
+  animation: map-locations-soften 0.9s ease both;
+}
+@keyframes map-locations-soften {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .map-locations { animation: none; }
+}
+.map-locations__inner {
+  max-width: 72rem;
+  margin: 0 auto;
+}
+.map-locations__head {
+  max-width: 38rem;
+  margin-bottom: 4rem;
+}
+.map-locations__eyebrow {
+  font-size: 0.8125rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin: 0 0 1.25rem;
+  padding-left: 2.5rem;
+  position: relative;
+}
+.map-locations__eyebrow::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 1.75rem;
+  height: 2px;
+  background: #d4632b;
+}
+.map-locations__title {
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  font-size: clamp(2.5rem, 5vw, 3.75rem);
+  line-height: 1.08;
+  margin: 0 0 1.5rem;
+}
+.map-locations__intro {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  margin: 0;
+}
+.map-locations__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+}
+.map-locations__map {
+  display: block;
+  position: relative;
+  background: #ede7de;
+  color: #1d1611;
+  text-decoration: none;
+  min-height: 22rem;
+  overflow: hidden;
+}
+.map-locations__map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 22rem;
+  border: 0;
+  filter: sepia(0.25) saturate(0.8);
+}
+.map-locations__tap {
+  display: block;
+  background: #1d1611;
+  color: #ede7de;
+  padding: 1rem 1.5rem;
+  font-size: 0.9375rem;
+  text-decoration: none;
+}
+.map-locations__tap:hover,
+.map-locations__tap:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+.map-locations__tap:focus-visible,
+.map-locations__link:focus-visible {
+  outline: 3px solid #d4632b;
+  outline-offset: 3px;
+}
+.map-locations__details {
+  display: grid;
+  gap: 2.5rem;
+  align-content: start;
+}
+.map-locations__block-title {
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-weight: 600;
+  font-size: 1.75rem;
+  line-height: 1.2;
+  margin: 0 0 0.75rem;
+}
+.map-locations__address {
+  font-style: normal;
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+.map-locations__note {
+  font-size: 1rem;
+  line-height: 1.75;
+  margin: 0;
+  max-width: 34rem;
+}
+.map-locations__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+.map-locations__list li {
+  padding: 0.75rem 0;
+  border-top: 1px solid #766a60;
+}
+.map-locations__list li:last-child {
+  border-bottom: 1px solid #766a60;
+}
+.map-locations__link {
+  color: #1d1611;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+  text-decoration-thickness: 1px;
+}
+.map-locations__link:hover {
+  text-decoration-thickness: 2px;
+}
+@media (min-width: 60rem) {
+  .map-locations { padding: 10rem 3rem; }
+  .map-locations__grid {
+    grid-template-columns: 1.15fr 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+  .map-locations__map,
+  .map-locations__map iframe { min-height: 32rem; }
+}
+.cei-faq {
+  background: #eee9e3;
+  color: #1d1611;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  padding: 7rem 1.5rem;
+}
+.cei-faq__inner {
+  max-width: 52rem;
+  margin: 0 auto;
+}
+.cei-faq__eyebrow {
+  margin: 0 0 1.25rem;
+  font-size: 0.8125rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #1d1611;
+}
+.cei-faq__title {
+  margin: 0 0 1.25rem;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  line-height: 1.1;
+  color: #1d1611;
+}
+.cei-faq__lead {
+  margin: 0 0 4rem;
+  max-width: 36rem;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: #1d1611;
+}
+.cei-faq__list {
+  border-top: 1px solid #1d1611;
+}
+.cei-faq__item {
+  border-bottom: 1px solid #1d1611;
+}
+.cei-faq__q {
+  margin: 0;
+  font-size: inherit;
+}
+.cei-faq__trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  width: 100%;
+  min-height: 4.5rem;
+  padding: 1.5rem 0;
+  background: transparent;
+  border: 0;
+  color: #1d1611;
+  text-align: left;
+  cursor: pointer;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(1.375rem, 3.2vw, 1.75rem);
+  line-height: 1.25;
+}
+.cei-faq__trigger:focus-visible {
+  outline: 2px solid #1d1611;
+  outline-offset: 4px;
+}
+.cei-faq__trigger:hover .cei-faq__label {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+.cei-faq__icon {
+  position: relative;
+  flex: 0 0 1.25rem;
+  width: 1.25rem;
+  height: 1.25rem;
+}
+.cei-faq__icon::before,
+.cei-faq__icon::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: #1d1611;
+}
+.cei-faq__icon::after {
+  transform: rotate(90deg);
+  transition: opacity 0.4s ease;
+}
+.cei-faq__trigger[aria-expanded="true"] .cei-faq__icon::after {
+  opacity: 0;
+}
+.cei-faq__panel {
+  padding: 0 0 2rem;
+  max-width: 42rem;
+}
+.cei-faq__panel[hidden] {
+  display: none;
+}
+.cei-faq__panel p {
+  margin: 0 0 1rem;
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  color: #1d1611;
+  text-align: left;
+}
+.cei-faq__panel p:last-child {
+  margin-bottom: 0;
+}
+.cei-faq__panel a {
+  color: #1d1611;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.cei-faq__panel a:focus-visible {
+  outline: 2px solid #1d1611;
+  outline-offset: 3px;
+}
+.cei-faq__panel:not([hidden]) {
+  animation: cei-faq-soften 0.5s ease both;
+}
+@keyframes cei-faq-soften {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.cei-faq__note {
+  margin: 3.5rem 0 0;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: #1d1611;
+}
+.cei-faq__note a {
+  color: #1d1611;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.cei-faq__note a:focus-visible {
+  outline: 2px solid #1d1611;
+  outline-offset: 3px;
+}
+@media (max-width: 40rem) {
+  .cei-faq { padding: 4.5rem 1.25rem; }
+  .cei-faq__lead { margin-bottom: 2.5rem; }
+  .cei-faq__trigger { min-height: 4.5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cei-faq__panel:not([hidden]) { animation: none; }
+  .cei-faq__icon::after { transition: none; }
+}
+.whatsapp_bar {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 50;
+  max-width: calc(100vw - 40px);
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  background: #1d1611;
+  color: #eee9e3;
+  border-left: 3px solid #d4632b;
+  padding: 14px 18px 16px 18px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
+  opacity: 0;
+  animation: whatsapp_bar_in 0.9s ease-out 0.6s forwards;
+}
+
+.whatsapp_bar .whatsapp_bar__title {
+  margin: 0 0 2px 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  font-size: 1.25rem;
+  line-height: 1.2;
+  color: #eee9e3;
+}
+
+.whatsapp_bar .whatsapp_bar__note {
+  margin: 0 0 12px 0;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: #eee9e3;
+}
+
+.whatsapp_bar .whatsapp_bar__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.whatsapp_bar .whatsapp_bar__link {
+  display: inline-block;
+  min-height: 44px;
+  padding: 12px 18px;
+  box-sizing: border-box;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  background: #eee9e3;
+  color: #1d1611;
+  border: 1px solid #eee9e3;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.whatsapp_bar .whatsapp_bar__link:hover {
+  background: #ede7de;
+}
+
+.whatsapp_bar .whatsapp_bar__link--quiet {
+  background: #1d1611;
+  color: #eee9e3;
+  border: 1px solid #eee9e3;
+}
+
+.whatsapp_bar .whatsapp_bar__link--quiet:hover {
+  background: #1d1611;
+  color: #ede7de;
+}
+
+.whatsapp_bar .whatsapp_bar__link:focus-visible {
+  outline: 3px solid #eee9e3;
+  outline-offset: 3px;
+}
+
+.whatsapp_bar .whatsapp_bar__vh {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@keyframes whatsapp_bar_in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp_bar {
+    animation: none;
+    opacity: 1;
+  }
+  .whatsapp_bar .whatsapp_bar__link {
+    transition: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .whatsapp_bar {
+    right: 12px;
+    left: 12px;
+    bottom: 16px;
+    max-width: none;
+    padding: 12px 14px 14px 14px;
+  }
+  .whatsapp_bar .whatsapp_bar__note {
+    display: none;
+  }
+  .whatsapp_bar .whatsapp_bar__title {
+    font-size: 1.125rem;
+    margin-bottom: 10px;
+  }
+  .whatsapp_bar .whatsapp_bar__actions {
+    flex-wrap: nowrap;
+  }
+  .whatsapp_bar .whatsapp_bar__link {
+    flex: 1 1 0;
+    text-align: center;
+    padding: 12px 8px;
+  }
+}
+.cei-footer {
+  background: #1d1611;
+  color: #eee9e3;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  padding: 6rem 1.5rem 2.5rem;
+}
+.cei-footer * {
+  box-sizing: border-box;
+}
+.cei-footer__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.cei-footer__top {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  padding-bottom: 4rem;
+  border-bottom: 1px solid rgba(238, 233, 227, 0.25);
+}
+.cei-footer__brand {
+  max-width: 28rem;
+}
+.cei-footer__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  color: #eee9e3;
+  text-decoration: none;
+}
+.cei-footer__logo img {
+  width: 56px;
+  height: 56px;
+  display: block;
+}
+.cei-footer__logo-name {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.75rem;
+  line-height: 1.15;
+}
+.cei-footer__tagline {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.5rem;
+  line-height: 1.35;
+  margin: 1.75rem 0 0.75rem;
+  color: #eee9e3;
+}
+.cei-footer__since {
+  margin: 0;
+  color: #eee9e3;
+}
+.cei-footer__values {
+  margin: 1.5rem 0 0;
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #eee9e3;
+}
+.cei-footer__groups {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0;
+}
+.cei-footer__group {
+  border-top: 1px solid rgba(238, 233, 227, 0.25);
+}
+.cei-footer__group:last-child {
+  border-bottom: 1px solid rgba(238, 233, 227, 0.25);
+}
+.cei-footer__summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 3.5rem;
+  cursor: pointer;
+  list-style: none;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.5rem;
+  color: #eee9e3;
+}
+.cei-footer__summary::-webkit-details-marker {
+  display: none;
+}
+.cei-footer__summary::after {
+  content: "+";
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  font-size: 1.25rem;
+  color: #eee9e3;
+}
+.cei-footer__group[open] > .cei-footer__summary::after {
+  content: "\2212";
+}
+.cei-footer__summary:focus-visible,
+.cei-footer a:focus-visible {
+  outline: 2px solid #eee9e3;
+  outline-offset: 4px;
+}
+.cei-footer__list {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 1.5rem;
+}
+.cei-footer__list li {
+  margin: 0;
+}
+.cei-footer a {
+  color: #eee9e3;
+  text-decoration: none;
+  background-image: linear-gradient(#eee9e3, #eee9e3);
+  background-size: 0 1px;
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  transition: background-size 0.4s ease;
+}
+.cei-footer a:hover {
+  background-size: 100% 1px;
+}
+.cei-footer__list a {
+  display: inline-block;
+  padding: 0.35rem 0;
+}
+.cei-footer__address {
+  font-style: normal;
+  padding: 0 0 1.5rem;
+  color: #eee9e3;
+}
+.cei-footer__address p {
+  margin: 0 0 0.9rem;
+}
+.cei-footer__placeholder {
+  color: #eee9e3;
+  border: 1px dashed rgba(238, 233, 227, 0.5);
+  padding: 0.75rem 1rem;
+  font-size: 0.9375rem;
+}
+.cei-footer__cta {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.85rem 1.6rem;
+  border: 1px solid #eee9e3;
+  color: #eee9e3;
+  background-image: none;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+.cei-footer a.cei-footer__cta:hover {
+  background-color: #eee9e3;
+  color: #1d1611;
+}
+.cei-footer__bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-top: 2rem;
+  font-size: 0.875rem;
+  color: #eee9e3;
+}
+.cei-footer__bottom p {
+  margin: 0;
+}
+.cei-footer__legal {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
+}
+.cei-footer__legal a {
+  display: inline-block;
+  padding: 0.3rem 0;
+}
+.cei-footer__rise {
+  animation: cei-footer-soften 0.9s ease both;
+}
+@keyframes cei-footer-soften {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cei-footer__rise { animation: none; }
+  .cei-footer a { transition: none; }
+}
+@media (min-width: 900px) {
+  .cei-footer {
+    padding: 8rem 3rem 3rem;
+  }
+  .cei-footer__top {
+    grid-template-columns: 1fr 2fr;
+    gap: 5rem;
+  }
+  .cei-footer__groups {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3rem;
+  }
+  .cei-footer__group,
+  .cei-footer__group:last-child {
+    border: 0;
+  }
+  .cei-footer__summary {
+    cursor: default;
+    pointer-events: none;
+    min-height: 0;
+    margin-bottom: 1.25rem;
+  }
+  .cei-footer__summary::after {
+    content: none;
+  }
+  .cei-footer__group[open] > .cei-footer__summary::after {
+    content: none;
+  }
+  .cei-footer__bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}</style>
+</head>
+<body>
+<header class="cei-nav" id="cei-nav">
+  <div class="cei-nav__inner">
+    <a class="cei-nav__brand" href="/">
+      <img class="cei-nav__logo" src="https://www.cornelianinteriors.com/assets/logo-mark-BvKKd6rN.png" alt="Cornelian Executive Interiors" width="48" height="48">
+      <h1 class="cei-nav__title">Cornelian Executive Interiors</h1>
+    </a>
+    <nav aria-label="Main">
+      <input class="cei-nav__check" type="checkbox" id="cei-nav-check" aria-label="Menu">
+      <label class="cei-nav__toggle-label" for="cei-nav-check">
+        <span class="cei-nav__toggle-open">Menu</span>
+        <span class="cei-nav__toggle-close">Close</span>
+      </label>
+      <div class="cei-nav__panel">
+        <ul class="cei-nav__links">
+          <li><a class="cei-nav__link" href="/">Home</a></li>
+          <li><a class="cei-nav__link" href="/projects">Projects</a></li>
+          <li><a class="cei-nav__link" href="/showcase">Showcase</a></li>
+          <li><a class="cei-nav__link" href="/services">Services</a></li>
+          <li><a class="cei-nav__link" href="/custom-furniture">Consoles &amp; Cabinets</a></li>
+          <li><a class="cei-nav__link" href="/chiitra">CHIITRA</a></li>
+          <li><a class="cei-nav__link" href="/blog">Blog</a></li>
+          <li><a class="cei-nav__link" href="/about">About</a></li>
+          <li><a class="cei-nav__link" href="/contact" aria-current="page">Contact</a></li>
+        </ul>
+        <a class="cei-nav__cta" href="/contact">Get Consultation</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<section class="corn-hero" aria-labelledby="corn-hero-title">
+  <div class="corn-hero__grid">
+    <div class="corn-hero__text">
+      <p class="corn-hero__eyebrow">Interior design and build, Noida</p>
+      <h1 class="corn-hero__title" id="corn-hero-title">Your home, designed and built by one studio.</h1>
+      <p class="corn-hero__lead">For homeowners and developers planning a full fit out. We design your space to your size and your style, then build it ourselves, from first sketch to the final finish.</p>
+      <p class="corn-hero__support">One team carries the whole project, so you are not left coordinating designers, contractors and suppliers on your own.</p>
+      <div class="corn-hero__actions">
+        <a class="corn-hero__button" href="/contact">Get Free Consultation</a>
+        <a class="corn-hero__link" href="/projects">See finished projects</a>
+      </div>
+    </div>
+    <figure class="corn-hero__figure">
+      <img class="corn-hero__photo" src="https://www.cornelianinteriors.com/assets/logo-mark-BvKKd6rN.png" alt="Cornelian Executive Interiors" width="960" height="1200">
+      <figcaption class="corn-hero__caption">Image placeholder: Cornelian to supply a photograph of a finished room from its own portfolio, with the project name and location for this caption.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="contact_form" aria-labelledby="contact-form-title">
+  <div class="contact_form__inner">
+    <h2 class="contact_form__title" id="contact-form-title">Send us a message</h2>
+    <hr class="contact_form__rule">
+    <p class="contact_form__intro">Every great space begins with a dialogue. Tell us a little about your project and our team will reply to you directly.</p>
+    <form class="contact_form__form" action="mailto:cornelianexecutiveinteriors@gmail.com" method="post" enctype="text/plain">
+      <div class="contact_form__field">
+        <label class="contact_form__label" for="cf-name">Your name</label>
+        <input class="contact_form__input" type="text" id="cf-name" name="name" autocomplete="name" required>
+      </div>
+      <div class="contact_form__field">
+        <label class="contact_form__label" for="cf-email">Email address</label>
+        <input class="contact_form__input" type="email" id="cf-email" name="email" autocomplete="email" inputmode="email" required>
+      </div>
+      <div class="contact_form__field">
+        <label class="contact_form__label" for="cf-phone">Phone number <span class="contact_form__hint">Optional, if you prefer a call</span></label>
+        <input class="contact_form__input" type="tel" id="cf-phone" name="phone" autocomplete="tel" inputmode="tel">
+      </div>
+      <div class="contact_form__field">
+        <label class="contact_form__label" for="cf-message">Your project <span class="contact_form__hint">The space, its size and what you have in mind</span></label>
+        <textarea class="contact_form__textarea" id="cf-message" name="message" rows="5" required></textarea>
+      </div>
+      <button class="contact_form__submit" type="submit">Send message</button>
+    </form>
+    <p class="contact_form__alt">Prefer to write or call? Email <a href="mailto:cornelianexecutiveinteriors@gmail.com">cornelianexecutiveinteriors@gmail.com</a> or phone <a href="tel:+919720130734">+91 97201 30734</a>.</p>
+  </div>
+</section>
+<section class="map-locations" aria-labelledby="map-locations-title">
+  <div class="map-locations__inner">
+    <div class="map-locations__head">
+      <p class="map-locations__eyebrow">Visit the studio</p>
+      <h2 class="map-locations__title" id="map-locations-title">Find us in Noida</h2>
+      <p class="map-locations__intro">Every great space begins with a dialogue. Come and talk through your vision with our team, in person or by phone.</p>
+    </div>
+
+    <div class="map-locations__grid">
+      <div class="map-locations__mapwrap">
+        <div class="map-locations__map">
+          <iframe title="Map showing the Cornelian Executive Interiors studio in Noida" src="https://www.google.com/maps?q=Cornelian+Executive+Interiors+Noida&output=embed" width="720" height="512" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <a class="map-locations__tap" href="https://www.google.com/maps/search/?api=1&query=Cornelian+Executive+Interiors+Noida">Open in Maps for directions</a>
+      </div>
+
+      <div class="map-locations__details">
+        <div>
+          <h3 class="map-locations__block-title">Address</h3>
+          <address class="map-locations__address">
+            Cornelian Executive Interiors<br>
+            [Studio street address to be supplied by the business]<br>
+            Noida, Uttar Pradesh<br>
+            [PIN code to be supplied by the business]
+          </address>
+        </div>
+
+        <div>
+          <h3 class="map-locations__block-title">Opening hours</h3>
+          <ul class="map-locations__list">
+            <li>[Days and opening hours to be supplied by the business]</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="map-locations__block-title">Getting in touch</h3>
+          <ul class="map-locations__list">
+            <li><a class="map-locations__link" href="tel:+919720130734">Phone +91 97201 30734</a></li>
+            <li><a class="map-locations__link" href="mailto:cornelianexecutiveinteriors@gmail.com">cornelianexecutiveinteriors@gmail.com</a></li>
+          </ul>
+        </div>
+
+        <p class="map-locations__note">[Directions and parking notes to be supplied by the business]</p>
+      </div>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Cornelian Executive Interiors",
+    "image": "https://www.cornelianinteriors.com/assets/logo-mark-BvKKd6rN.png",
+    "url": "https://www.cornelianinteriors.com/contact",
+    "telephone": "+919720130734",
+    "email": "cornelianexecutiveinteriors@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Noida",
+      "addressRegion": "Uttar Pradesh",
+      "addressCountry": "IN"
+    },
+    "sameAs": ["https://instagram.com/world_cornelian"]
+  }
+  </script>
+</section>
+<section class="cei-faq" aria-labelledby="cei-faq-title">
+  <div class="cei-faq__inner">
+    <p class="cei-faq__eyebrow">Before you write to us</p>
+    <h2 class="cei-faq__title" id="cei-faq-title">Questions we are often asked</h2>
+    <p class="cei-faq__lead">A fit out is a large decision, and it is right to ask before you begin. If your question is not here, send it to us and we will answer it plainly.</p>
+
+    <div class="cei-faq__list">
+      <div class="cei-faq__item">
+        <h3 class="cei-faq__q">
+          <button class="cei-faq__trigger" type="button" id="cei-faq-btn-1" aria-expanded="true" aria-controls="cei-faq-panel-1">
+            <span class="cei-faq__label">Do you handle both design and build?</span>
+            <span class="cei-faq__icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="cei-faq__panel" id="cei-faq-panel-1" role="region" aria-labelledby="cei-faq-btn-1">
+          <p>Yes. Cornelian Executive Interiors looks after your project from the first conversation to the finished space. One studio is responsible for the design and the build, so you are not left coordinating several parties.</p>
+        </div>
+      </div>
+
+      <div class="cei-faq__item">
+        <h3 class="cei-faq__q">
+          <button class="cei-faq__trigger" type="button" id="cei-faq-btn-2" aria-expanded="false" aria-controls="cei-faq-panel-2">
+            <span class="cei-faq__label">How will I know what my fit out will cost?</span>
+            <span class="cei-faq__icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="cei-faq__panel" id="cei-faq-panel-2" role="region" aria-labelledby="cei-faq-btn-2" hidden>
+          <p>We quote item by item, so you can see what each part of your space will cost before you commit. Transparency is one of the four values we work by, alongside trust, quality and value.</p>
+        </div>
+      </div>
+
+      <div class="cei-faq__item">
+        <h3 class="cei-faq__q">
+          <button class="cei-faq__trigger" type="button" id="cei-faq-btn-3" aria-expanded="false" aria-controls="cei-faq-panel-3">
+            <span class="cei-faq__label">What if I only have an idea and no fixed plan?</span>
+            <span class="cei-faq__icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="cei-faq__panel" id="cei-faq-panel-3" role="region" aria-labelledby="cei-faq-btn-3" hidden>
+          <p>That is a good place to begin. Every great space starts with a dialogue. Tell us your vision, your size and your style, and we will talk it through with you.</p>
+        </div>
+      </div>
+
+      <div class="cei-faq__item">
+        <h3 class="cei-faq__q">
+          <button class="cei-faq__trigger" type="button" id="cei-faq-btn-4" aria-expanded="false" aria-controls="cei-faq-panel-4">
+            <span class="cei-faq__label">Is the first consultation free?</span>
+            <span class="cei-faq__icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="cei-faq__panel" id="cei-faq-panel-4" role="region" aria-labelledby="cei-faq-btn-4" hidden>
+          <p>Yes. You can book a free consultation using the contact form above, or write to us at <a href="mailto:cornelianexecutiveinteriors@gmail.com">cornelianexecutiveinteriors@gmail.com</a>.</p>
+        </div>
+      </div>
+
+      <div class="cei-faq__item">
+        <h3 class="cei-faq__q">
+          <button class="cei-faq__trigger" type="button" id="cei-faq-btn-5" aria-expanded="false" aria-controls="cei-faq-panel-5">
+            <span class="cei-faq__label">How long will my project take?</span>
+            <span class="cei-faq__icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="cei-faq__panel" id="cei-faq-panel-5" role="region" aria-labelledby="cei-faq-btn-5" hidden>
+          <p>Timelines depend on the size and scope of your space. The studio needs to supply typical timelines for each stage here. Until then, ask us on a call and we will give you a schedule for your own project.</p>
+        </div>
+      </div>
+
+      <div class="cei-faq__item">
+        <h3 class="cei-faq__q">
+          <button class="cei-faq__trigger" type="button" id="cei-faq-btn-6" aria-expanded="false" aria-controls="cei-faq-panel-6">
+            <span class="cei-faq__label">Which areas do you work in?</span>
+            <span class="cei-faq__icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="cei-faq__panel" id="cei-faq-panel-6" role="region" aria-labelledby="cei-faq-btn-6" hidden>
+          <p>We are based in Noida. The studio needs to supply the full list of cities and regions it takes projects in. If your site is elsewhere, tell us where and we will confirm.</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="cei-faq__note">Still wondering about something? Call <a href="tel:+919720130734">+91 97201 30734</a> or <a href="/contact">request a consultation</a>.</p>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you handle both design and build?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Cornelian Executive Interiors looks after your project from the first conversation to the finished space. One studio is responsible for the design and the build, so you are not left coordinating several parties."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How will I know what my fit out will cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We quote item by item, so you can see what each part of your space will cost before you commit. Transparency is one of the four values we work by, alongside trust, quality and value."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if I only have an idea and no fixed plan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That is a good place to begin. Every great space starts with a dialogue. Tell us your vision, your size and your style, and we will talk it through with you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the first consultation free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can book a free consultation using the contact form, or write to us at cornelianexecutiveinteriors@gmail.com."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long will my project take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Timelines depend on the size and scope of your space. Ask us on a call and we will give you a schedule for your own project."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which areas do you work in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We are based in Noida. If your site is elsewhere, tell us where and we will confirm."
+          }
+        }
+      ]
+    }
+    </script>
+  </div>
+</section>
+<aside class="whatsapp_bar" aria-labelledby="whatsapp_bar_title">
+  <h2 class="whatsapp_bar__title" id="whatsapp_bar_title">Speak to the studio</h2>
+  <p class="whatsapp_bar__note">Prefer a quick word? Message or call us on +91 97201 30734.</p>
+  <div class="whatsapp_bar__actions">
+    <a class="whatsapp_bar__link" href="https://wa.me/919720130734">Chat on WhatsApp<span class="whatsapp_bar__vh">, opens WhatsApp with Cornelian Executive Interiors on +91 97201 30734</span></a>
+    <a class="whatsapp_bar__link whatsapp_bar__link--quiet" href="tel:+919720130734">Call the studio<span class="whatsapp_bar__vh">, dials +91 97201 30734</span></a>
+  </div>
+</aside>
+<footer class="cei-footer" aria-label="Site footer">
+  <div class="cei-footer__inner cei-footer__rise">
+    <div class="cei-footer__top">
+      <div class="cei-footer__brand">
+        <a class="cei-footer__logo" href="/">
+          <img src="https://www.cornelianinteriors.com/assets/logo-mark-BvKKd6rN.png" alt="Cornelian Executive Interiors" width="56" height="56">
+          <span class="cei-footer__logo-name">Cornelian Executive Interiors</span>
+        </a>
+        <p class="cei-footer__tagline">Crafting Timeless Spaces with Modern Grace.</p>
+        <p class="cei-footer__since">Transforming visions into luxurious realities since 2020.</p>
+        <p class="cei-footer__values">Trust &bull; Transparency &bull; Quality &bull; Value</p>
+      </div>
+
+      <div class="cei-footer__groups">
+        <details class="cei-footer__group" open>
+          <summary class="cei-footer__summary"><h2 class="cei-footer__heading" style="margin:0;font:inherit;">Explore</h2></summary>
+          <ul class="cei-footer__list">
+            <li><a href="/">Home</a></li>
+            <li><a href="/projects">Projects</a></li>
+            <li><a href="/showcase">Showcase</a></li>
+            <li><a href="/services">Services</a></li>
+            <li><a href="/custom-furniture">Consoles &amp; Cabinets</a></li>
+            <li><a href="/chiitra">CHIITRA</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact">Contact</a></li>
+          </ul>
+        </details>
+
+        <details class="cei-footer__group" open>
+          <summary class="cei-footer__summary"><h2 class="cei-footer__heading" style="margin:0;font:inherit;">Visit and write</h2></summary>
+          <address class="cei-footer__address">
+            <p class="cei-footer__placeholder">Studio street address, Noida, pin code: to be supplied by Cornelian Executive Interiors.</p>
+            <p><a href="tel:+919720130734">+91 97201 30734</a></p>
+            <p><a href="mailto:cornelianexecutiveinteriors@gmail.com">cornelianexecutiveinteriors@gmail.com</a></p>
+            <p><a href="https://instagram.com/world_cornelian">Instagram @world_cornelian</a></p>
+            <a class="cei-footer__cta" href="/contact">Get Free Consultation</a>
+          </address>
+        </details>
+
+        <details class="cei-footer__group" open>
+          <summary class="cei-footer__summary"><h2 class="cei-footer__heading" style="margin:0;font:inherit;">Legal</h2></summary>
+          <ul class="cei-footer__list">
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms and Conditions</a></li>
+          </ul>
+          <p class="cei-footer__placeholder">Registered business name and registration details: to be supplied by the studio.</p>
+        </details>
+      </div>
+    </div>
+
+    <div class="cei-footer__bottom">
+      <p>&copy; 2026 Cornelian Executive Interiors. All rights reserved.</p>
+      <ul class="cei-footer__legal">
+        <li><a href="/privacy">Privacy</a></li>
+        <li><a href="/terms">Terms</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
