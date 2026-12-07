@@ -1,0 +1,1169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Projects | Interior Design Portfolio | Cornelian Interiors Noida</title>
+<style>*,*::before,*::after{box-sizing:border-box}
+body{margin:0}
+img,svg,video{max-width:100%;height:auto;display:block}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
+}
+.cei-nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #1d1611;
+  color: #eee9e3;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+}
+.cei-nav *,
+.cei-nav *::before,
+.cei-nav *::after {
+  box-sizing: border-box;
+}
+.cei-nav a {
+  color: #eee9e3;
+  text-decoration: none;
+}
+.cei-nav a:focus-visible,
+.cei-nav label:focus-within {
+  outline: 2px solid #eee9e3;
+  outline-offset: 4px;
+}
+.cei-nav .cei-nav__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 28px 48px;
+  animation: cei-nav-soften 0.8s ease both;
+}
+@keyframes cei-nav-soften {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.cei-nav .cei-nav__brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+.cei-nav .cei-nav__logo {
+  display: block;
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+.cei-nav .cei-nav__title {
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  font-size: 1.5rem;
+  line-height: 1.1;
+  letter-spacing: 0.02em;
+  color: #eee9e3;
+}
+.cei-nav .cei-nav__title a {
+  display: block;
+}
+.cei-nav .cei-nav__title span {
+  display: block;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  font-size: 0.6rem;
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+.cei-nav .cei-nav__toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+  width: 1px;
+  height: 1px;
+}
+.cei-nav .cei-nav__burger {
+  display: none;
+}
+.cei-nav .cei-nav__panel {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.cei-nav .cei-nav__list {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.cei-nav .cei-nav__list a {
+  display: inline-block;
+  padding: 6px 0;
+  font-size: 0.82rem;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  border-bottom: 1px solid transparent;
+}
+.cei-nav .cei-nav__list a:hover {
+  border-bottom-color: #eee9e3;
+}
+.cei-nav .cei-nav__list a[aria-current="page"] {
+  border-bottom-color: #eee9e3;
+}
+.cei-nav .cei-nav__cta {
+  display: inline-block;
+  padding: 12px 26px;
+  border: 1px solid #eee9e3;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+.cei-nav .cei-nav__cta:hover {
+  background: #eee9e3;
+  color: #1d1611;
+}
+.cei-nav .cei-nav__rule {
+  height: 1px;
+  background: #d4632b;
+  width: 64px;
+  margin: 0 0 0 48px;
+}
+@media (min-width: 1025px) {
+  .cei-nav {
+    transition: padding 0.4s ease;
+  }
+  .cei-nav .cei-nav__bar {
+    transition: padding 0.4s ease;
+  }
+  @supports (animation-timeline: scroll()) {
+    .cei-nav .cei-nav__bar {
+      animation: cei-nav-shrink linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 160px;
+    }
+    @keyframes cei-nav-shrink {
+      from { padding-top: 28px; padding-bottom: 28px; }
+      to { padding-top: 12px; padding-bottom: 12px; }
+    }
+  }
+}
+@media (max-width: 1024px) {
+  .cei-nav .cei-nav__bar {
+    padding: 14px 24px;
+  }
+  .cei-nav .cei-nav__rule {
+    margin-left: 24px;
+  }
+  .cei-nav .cei-nav__logo {
+    width: 38px;
+    height: 38px;
+  }
+  .cei-nav .cei-nav__title {
+    font-size: 1.25rem;
+  }
+  .cei-nav .cei-nav__burger {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    min-height: 44px;
+    font-size: 0.78rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    cursor: pointer;
+    position: relative;
+    z-index: 3;
+    color: #eee9e3;
+  }
+  .cei-nav .cei-nav__burger-lines {
+    display: inline-block;
+    width: 24px;
+    height: 1px;
+    background: #eee9e3;
+    position: relative;
+  }
+  .cei-nav .cei-nav__burger-lines::before,
+  .cei-nav .cei-nav__burger-lines::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 24px;
+    height: 1px;
+    background: #eee9e3;
+  }
+  .cei-nav .cei-nav__burger-lines::before { top: -7px; }
+  .cei-nav .cei-nav__burger-lines::after { top: 7px; }
+  .cei-nav .cei-nav__panel {
+    position: fixed;
+    inset: 0;
+    z-index: 2;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 40px;
+    padding: 96px 32px 48px;
+    background: #1d1611;
+    overflow-y: auto;
+  }
+  .cei-nav .cei-nav__toggle:checked ~ .cei-nav__panel {
+    display: flex;
+    animation: cei-nav-soften 0.5s ease both;
+  }
+  .cei-nav .cei-nav__toggle:checked ~ .cei-nav__burger .cei-nav__burger-lines {
+    background: transparent;
+  }
+  .cei-nav .cei-nav__toggle:checked ~ .cei-nav__burger .cei-nav__burger-lines::before {
+    top: 0;
+    transform: rotate(45deg);
+  }
+  .cei-nav .cei-nav__toggle:checked ~ .cei-nav__burger .cei-nav__burger-lines::after {
+    top: 0;
+    transform: rotate(-45deg);
+  }
+  .cei-nav .cei-nav__toggle:focus-visible ~ .cei-nav__burger {
+    outline: 2px solid #eee9e3;
+    outline-offset: 4px;
+  }
+  .cei-nav .cei-nav__list {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .cei-nav .cei-nav__list a {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 2rem;
+    letter-spacing: 0.01em;
+    padding: 8px 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cei-nav .cei-nav__bar,
+  .cei-nav .cei-nav__toggle:checked ~ .cei-nav__panel {
+    animation: none;
+  }
+  .cei-nav .cei-nav__cta {
+    transition: none;
+  }
+}
+.ci-hero {
+  background: #eee9e3;
+  color: #1d1611;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  padding: 72px 24px 80px;
+}
+.ci-hero__grid {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 48px;
+  align-items: center;
+}
+.ci-hero__text {
+  order: 1;
+}
+.ci-hero__media {
+  order: 2;
+  margin: 0;
+}
+.ci-hero__eyebrow {
+  margin: 0 0 24px;
+  font-size: 0.8125rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #1d1611;
+}
+.ci-hero__rule {
+  display: block;
+  width: 56px;
+  height: 2px;
+  background: #d4632b;
+  margin: 0 0 32px;
+}
+.ci-hero__title {
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  font-size: clamp(2.5rem, 7vw, 4.75rem);
+  line-height: 1.04;
+  letter-spacing: -0.01em;
+  margin: 0 0 32px;
+  color: #1d1611;
+}
+.ci-hero__lead {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  max-width: 34em;
+  margin: 0 0 20px;
+  color: #1d1611;
+  text-align: left;
+}
+.ci-hero__note {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  max-width: 34em;
+  margin: 0 0 40px;
+  color: #1d1611;
+  text-align: left;
+}
+.ci-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px 32px;
+}
+.ci-hero__cta {
+  display: inline-block;
+  background: #1d1611;
+  color: #eee9e3;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  padding: 18px 36px;
+  border: 1px solid #1d1611;
+  border-radius: 0;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+.ci-hero__cta:hover {
+  background: #000000;
+  color: #ffffff;
+}
+.ci-hero__cta:focus-visible,
+.ci-hero__link:focus-visible {
+  outline: 2px solid #1d1611;
+  outline-offset: 4px;
+}
+.ci-hero__link {
+  color: #1d1611;
+  font-size: 0.9375rem;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 1px;
+}
+.ci-hero__link:hover {
+  text-decoration-thickness: 2px;
+}
+.ci-hero__figure {
+  margin: 0;
+}
+.ci-hero__img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  background: #ede7de;
+}
+.ci-hero__caption {
+  margin: 16px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  letter-spacing: 0.04em;
+  color: #1d1611;
+  text-align: left;
+}
+@keyframes ci-hero-soften {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.ci-hero__text,
+.ci-hero__media {
+  animation: ci-hero-soften 1.2s ease both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .ci-hero__text,
+  .ci-hero__media {
+    animation: none;
+  }
+  .ci-hero__cta {
+    transition: none;
+  }
+}
+@media (min-width: 900px) {
+  .ci-hero {
+    padding: 112px 56px 120px;
+  }
+  .ci-hero__grid {
+    grid-template-columns: 5fr 7fr;
+    gap: 96px;
+  }
+  .ci-hero__img {
+    aspect-ratio: 5 / 6;
+  }
+}
+.cei-gallery {
+  background: #eee9e3;
+  color: #1d1611;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  padding: 7rem 1.5rem;
+}
+.cei-gallery__inner {
+  max-width: 78rem;
+  margin: 0 auto;
+}
+.cei-gallery__head {
+  max-width: 38rem;
+  margin: 0 0 4rem;
+}
+.cei-gallery__eyebrow {
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin: 0 0 1.25rem;
+  color: #1d1611;
+}
+.cei-gallery__title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(2.4rem, 5vw, 3.8rem);
+  line-height: 1.08;
+  margin: 0 0 1.5rem;
+  color: #1d1611;
+}
+.cei-gallery__lede {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  margin: 0;
+  color: #1d1611;
+}
+.cei-gallery__rule {
+  width: 3rem;
+  height: 2px;
+  background: #d4632b;
+  border: 0;
+  margin: 0 0 2rem;
+}
+.cei-gallery__grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  column-count: 1;
+  column-gap: 1.5rem;
+}
+.cei-gallery__item {
+  break-inside: avoid;
+  margin: 0 0 1.5rem;
+  animation: cei-gallery-soften 0.9s ease both;
+}
+.cei-gallery__figure {
+  margin: 0;
+  background: #ede7de;
+}
+.cei-gallery__img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.cei-gallery__cap {
+  padding: 1rem 1.25rem 1.25rem;
+  background: #ede7de;
+  color: #1d1611;
+}
+.cei-gallery__name {
+  display: block;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.4rem;
+  line-height: 1.2;
+  color: #1d1611;
+}
+.cei-gallery__place {
+  display: block;
+  margin-top: 0.3rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  color: #1d1611;
+}
+.cei-gallery__link {
+  display: inline-block;
+  margin-top: 3.5rem;
+  padding: 1rem 2rem;
+  background: #1d1611;
+  color: #eee9e3;
+  font-size: 0.95rem;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+}
+.cei-gallery__link:hover,
+.cei-gallery__link:focus-visible {
+  background: #000000;
+  color: #eee9e3;
+  outline: 2px solid #d4632b;
+  outline-offset: 3px;
+}
+@keyframes cei-gallery-soften {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@media (min-width: 40rem) {
+  .cei-gallery__grid { column-count: 2; }
+}
+@media (min-width: 64rem) {
+  .cei-gallery { padding: 9rem 3rem; }
+  .cei-gallery__grid { column-count: 3; column-gap: 2rem; }
+  .cei-gallery__item { margin-bottom: 2rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cei-gallery__item { animation: none; }
+}
+.trust-bar {
+  background: #eee9e3;
+  color: #1d1611;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  padding: 96px 8vw;
+  box-sizing: border-box;
+}
+.trust-bar *,
+.trust-bar *::before,
+.trust-bar *::after {
+  box-sizing: border-box;
+}
+.trust-bar .trust-bar__inner {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+.trust-bar .trust-bar__head {
+  max-width: 560px;
+  margin: 0 0 56px;
+}
+.trust-bar .trust-bar__title {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 500;
+  font-size: clamp(2rem, 3.6vw, 3rem);
+  line-height: 1.15;
+  margin: 0 0 16px;
+  color: #1d1611;
+}
+.trust-bar .trust-bar__lead {
+  font-size: 1rem;
+  line-height: 1.75;
+  margin: 0;
+  color: #1d1611;
+  text-align: left;
+}
+.trust-bar .trust-bar__row {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 32px 0;
+  border-top: 1px solid #766a60;
+  border-bottom: 1px solid #766a60;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  -webkit-overflow-scrolling: touch;
+}
+.trust-bar .trust-bar__row:focus-visible {
+  outline: 2px solid #1d1611;
+  outline-offset: 6px;
+}
+.trust-bar .trust-bar__item {
+  flex: 1 0 180px;
+  min-height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  scroll-snap-align: start;
+}
+.trust-bar .trust-bar__logo {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  max-height: 72px;
+  width: auto;
+  filter: grayscale(1);
+  opacity: 0.85;
+}
+.trust-bar .trust-bar__placeholder {
+  width: 100%;
+  min-height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 16px;
+  border: 1px dashed #766a60;
+  background: #ede7de;
+  color: #1d1611;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+.trust-bar .trust-bar__note {
+  margin: 24px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: #1d1611;
+  max-width: 560px;
+}
+.trust-bar .trust-bar__values {
+  margin: 56px 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 40px;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.375rem;
+  color: #1d1611;
+}
+@media (max-width: 720px) {
+  .trust-bar {
+    padding: 64px 6vw;
+  }
+  .trust-bar .trust-bar__head {
+    margin-bottom: 40px;
+  }
+  .trust-bar .trust-bar__row {
+    justify-content: flex-start;
+    gap: 24px;
+    padding: 24px 0;
+  }
+  .trust-bar .trust-bar__item {
+    flex: 0 0 160px;
+  }
+  .trust-bar .trust-bar__values {
+    margin-top: 40px;
+    font-size: 1.25rem;
+  }
+}
+.cta_band {
+  background: #1d1611;
+  color: #eee9e3;
+  padding: 7rem 2rem;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  opacity: 0;
+  animation: cta_band_soften 1.2s ease-out 0.1s forwards;
+}
+
+.cta_band .cta_band__inner {
+  max-width: 62rem;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+}
+
+.cta_band .cta_band__text {
+  max-width: 36rem;
+}
+
+.cta_band .cta_band__title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  margin: 0 0 1.25rem;
+  color: #eee9e3;
+}
+
+.cta_band .cta_band__sentence {
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  margin: 0;
+  color: #eee9e3;
+}
+
+.cta_band .cta_band__button {
+  display: inline-block;
+  flex-shrink: 0;
+  background: #eee9e3;
+  color: #1d1611;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  padding: 1.15rem 2.75rem;
+  border: 1px solid #eee9e3;
+  border-radius: 0;
+  min-height: 3.5rem;
+  line-height: 1.2;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.cta_band .cta_band__button:hover {
+  background: #1d1611;
+  color: #eee9e3;
+}
+
+.cta_band .cta_band__button:focus-visible {
+  outline: 2px solid #eee9e3;
+  outline-offset: 4px;
+}
+
+@keyframes cta_band_soften {
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cta_band {
+    animation: none;
+    opacity: 1;
+  }
+  .cta_band .cta_band__button {
+    transition: none;
+  }
+}
+
+@media (max-width: 48rem) {
+  .cta_band {
+    padding: 5rem 1.5rem;
+  }
+  .cta_band .cta_band__inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2.25rem;
+  }
+  .cta_band .cta_band__text {
+    max-width: none;
+  }
+  .cta_band .cta_band__button {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 1.25rem 1.5rem;
+    min-height: 3.75rem;
+  }
+}
+.cei-footer {
+  background: #1d1611;
+  color: #eee9e3;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  padding: 7rem 1.5rem 2.5rem;
+}
+.cei-footer * {
+  box-sizing: border-box;
+}
+.cei-footer__inner {
+  max-width: 76rem;
+  margin: 0 auto;
+}
+.cei-footer__top {
+  display: grid;
+  grid-template-columns: 1.2fr 2fr;
+  gap: 5rem;
+  padding-bottom: 5rem;
+  border-bottom: 1px solid #766a60;
+}
+.cei-footer__brand img {
+  display: block;
+  width: 56px;
+  height: auto;
+  margin-bottom: 1.75rem;
+}
+.cei-footer__title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  font-size: 2.25rem;
+  line-height: 1.15;
+  margin: 0 0 1.25rem;
+  color: #eee9e3;
+}
+.cei-footer__lead {
+  margin: 0 0 2rem;
+  max-width: 26rem;
+  color: #eee9e3;
+}
+.cei-footer__address {
+  font-style: normal;
+  margin: 0;
+  color: #eee9e3;
+}
+.cei-footer__address p {
+  margin: 0 0 0.5rem;
+}
+.cei-footer__placeholder {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border: 1px dashed #766a60;
+  color: #eee9e3;
+}
+.cei-footer__groups {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+}
+.cei-footer__group {
+  border: 0;
+}
+.cei-footer__group summary {
+  list-style: none;
+  cursor: default;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #eee9e3;
+  margin: 0 0 1.25rem;
+  display: block;
+}
+.cei-footer__group summary::-webkit-details-marker {
+  display: none;
+}
+.cei-footer__group summary h3 {
+  font: inherit;
+  margin: 0;
+  color: inherit;
+}
+.cei-footer__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.cei-footer__list li {
+  margin: 0 0 0.75rem;
+}
+.cei-footer a {
+  color: #eee9e3;
+  text-decoration: none;
+  background-image: linear-gradient(#d4632b, #d4632b);
+  background-size: 0 1px;
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  padding-bottom: 2px;
+  transition: background-size 0.4s ease;
+}
+.cei-footer a:hover,
+.cei-footer a:focus-visible {
+  background-size: 100% 1px;
+}
+.cei-footer a:focus-visible {
+  outline: 2px solid #eee9e3;
+  outline-offset: 4px;
+}
+.cei-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem 2rem;
+  padding-top: 2rem;
+  font-size: 0.875rem;
+  color: #eee9e3;
+}
+.cei-footer__bottom p {
+  margin: 0;
+}
+.cei-footer__legal {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.75rem;
+}
+@media (max-width: 62rem) {
+  .cei-footer__top {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+}
+@media (max-width: 40rem) {
+  .cei-footer {
+    padding: 4.5rem 1.25rem 2rem;
+  }
+  .cei-footer__top {
+    padding-bottom: 3rem;
+  }
+  .cei-footer__groups {
+    grid-template-columns: 1fr;
+    gap: 0;
+    border-top: 1px solid #766a60;
+  }
+  .cei-footer__group {
+    border-bottom: 1px solid #766a60;
+  }
+  .cei-footer__group summary {
+    cursor: pointer;
+    margin: 0;
+    padding: 1.1rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .cei-footer__group summary::after {
+    content: "+";
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    font-size: 1.25rem;
+    color: #eee9e3;
+  }
+  .cei-footer__group[open] summary::after {
+    content: "\2212";
+  }
+  .cei-footer__group summary:focus-visible {
+    outline: 2px solid #eee9e3;
+    outline-offset: 2px;
+  }
+  .cei-footer__list {
+    padding-bottom: 1rem;
+  }
+  .cei-footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cei-footer a {
+    transition: none;
+  }
+}</style>
+</head>
+<body>
+<header class="cei-nav">
+  <div class="cei-nav__bar">
+    <div class="cei-nav__brand">
+      <a href="/" aria-label="Cornelian Executive Interiors, home">
+        <img class="cei-nav__logo" src="https://www.cornelianinteriors.com/assets/logo-mark-BvKKd6rN.png" alt="Cornelian Executive Interiors" width="44" height="44">
+      </a>
+      <h1 class="cei-nav__title"><a href="/">Cornelian<span>Executive Interiors</span></a></h1>
+    </div>
+    <nav aria-label="Main">
+      <input class="cei-nav__toggle" type="checkbox" id="cei-nav-toggle" aria-label="Open menu">
+      <label class="cei-nav__burger" for="cei-nav-toggle" aria-hidden="true">
+        <span class="cei-nav__burger-lines"></span>
+        <span>Menu</span>
+      </label>
+      <div class="cei-nav__panel">
+        <ul class="cei-nav__list">
+          <li><a href="/">Home</a></li>
+          <li><a href="/projects" aria-current="page">Projects</a></li>
+          <li><a href="/showcase">Showcase</a></li>
+          <li><a href="/services">Services</a></li>
+          <li><a href="/custom-furniture">Consoles &amp; Cabinets</a></li>
+          <li><a href="/chiitra">CHIITRA</a></li>
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+        <a class="cei-nav__cta" href="/contact">Get Consultation</a>
+      </div>
+    </nav>
+  </div>
+  <div class="cei-nav__rule" aria-hidden="true"></div>
+</header>
+<section class="ci-hero" aria-labelledby="ci-hero-title">
+  <div class="ci-hero__grid">
+    <div class="ci-hero__text">
+      <p class="ci-hero__eyebrow">Interior design and build, Noida</p>
+      <span class="ci-hero__rule" aria-hidden="true"></span>
+      <h1 class="ci-hero__title" id="ci-hero-title">Crafting timeless spaces with modern grace.</h1>
+      <p class="ci-hero__lead">For homeowners and developers planning a full fit out, we design and build your home from first sketch to final finish. Luxurious residential and commercial spaces, made to your size and your style.</p>
+      <p class="ci-hero__note">One studio handles the whole project, so you deal with one team, not many. Transforming visions into luxurious realities since 2020.</p>
+      <div class="ci-hero__actions">
+        <a class="ci-hero__cta" href="/contact">Get Free Consultation</a>
+        <a class="ci-hero__link" href="/projects">See our projects</a>
+      </div>
+    </div>
+    <div class="ci-hero__media">
+      <figure class="ci-hero__figure">
+        <img class="ci-hero__img" src="https://www.cornelianinteriors.com/assets/parx-laureate-1-C8v4Euop.jpg" alt="Finished living space at Parx Laureate, a Cornelian Executive Interiors residential project in Noida" width="1000" height="1200">
+        <figcaption class="ci-hero__caption">Parx Laureate, Residential, Noida</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<section class="cei-gallery" aria-labelledby="cei-gallery-title">
+  <div class="cei-gallery__inner">
+    <header class="cei-gallery__head">
+      <p class="cei-gallery__eyebrow">The Portfolio</p>
+      <h2 class="cei-gallery__title" id="cei-gallery-title">Room by room, as we built it</h2>
+      <hr class="cei-gallery__rule">
+      <p class="cei-gallery__lede">Each project is a testament to our commitment to excellence. Luxurious residential and commercial spaces, crafted with meticulous attention to detail.</p>
+    </header>
+
+    <ul class="cei-gallery__grid">
+      <li class="cei-gallery__item">
+        <figure class="cei-gallery__figure">
+          <img class="cei-gallery__img" src="https://www.cornelianinteriors.com/assets/parx-laureate-1-C8v4Euop.jpg" alt="Parx Laureate residence in Noida, interior view" width="1200" height="1500" loading="lazy">
+          <figcaption class="cei-gallery__cap">
+            <span class="cei-gallery__name">Parx Laureate</span>
+            <span class="cei-gallery__place">Residential, Noida</span>
+          </figcaption>
+        </figure>
+      </li>
+      <li class="cei-gallery__item">
+        <figure class="cei-gallery__figure">
+          <img class="cei-gallery__img" src="https://www.cornelianinteriors.com/assets/mezzaria1-1-5K4gU9Rt.jpg" alt="Mahagun Mezzaria I residence in Greater Noida, interior view" width="1200" height="800" loading="lazy">
+          <figcaption class="cei-gallery__cap">
+            <span class="cei-gallery__name">Mahagun Mezzaria I</span>
+            <span class="cei-gallery__place">Residential, Greater Noida</span>
+          </figcaption>
+        </figure>
+      </li>
+      <li class="cei-gallery__item">
+        <figure class="cei-gallery__figure">
+          <img class="cei-gallery__img" src="https://www.cornelianinteriors.com/assets/mezzaria2-1-PzSqvS92.jpg" alt="Mahagun Mezzaria II residence in Greater Noida, interior view" width="1200" height="1400" loading="lazy">
+          <figcaption class="cei-gallery__cap">
+            <span class="cei-gallery__name">Mahagun Mezzaria II</span>
+            <span class="cei-gallery__place">Residential, Greater Noida</span>
+          </figcaption>
+        </figure>
+      </li>
+      <li class="cei-gallery__item">
+        <figure class="cei-gallery__figure">
+          <img class="cei-gallery__img" src="https://www.cornelianinteriors.com/assets/cd2b4dce-5c3c-4332-85df-30cdb2228c7e-2Mu-Ii3s.jpg" alt="The Grand Foyer by Cornelian Executive Interiors" width="1200" height="900" loading="lazy">
+          <figcaption class="cei-gallery__cap">
+            <span class="cei-gallery__name">The Grand Foyer</span>
+            <span class="cei-gallery__place">Location to be supplied by the studio</span>
+          </figcaption>
+        </figure>
+      </li>
+      <li class="cei-gallery__item">
+        <figure class="cei-gallery__figure">
+          <img class="cei-gallery__img" src="https://www.cornelianinteriors.com/assets/3ab367b4-6781-499a-b9cd-a404d169005a-_jXQFBN0.jpg" alt="Family Living room by Cornelian Executive Interiors" width="1200" height="1450" loading="lazy">
+          <figcaption class="cei-gallery__cap">
+            <span class="cei-gallery__name">Family Living</span>
+            <span class="cei-gallery__place">Location to be supplied by the studio</span>
+          </figcaption>
+        </figure>
+      </li>
+      <li class="cei-gallery__item">
+        <figure class="cei-gallery__figure">
+          <img class="cei-gallery__img" src="https://www.cornelianinteriors.com/assets/757ae974-c9e9-4361-8eb5-64e72e3c872d-B90y4hUc.jpg" alt="The Drawing Room by Cornelian Executive Interiors" width="1200" height="800" loading="lazy">
+          <figcaption class="cei-gallery__cap">
+            <span class="cei-gallery__name">The Drawing Room</span>
+            <span class="cei-gallery__place">Location to be supplied by the studio</span>
+          </figcaption>
+        </figure>
+      </li>
+      <li class="cei-gallery__item">
+        <figure class="cei-gallery__figure">
+          <img class="cei-gallery__img" src="https://www.cornelianinteriors.com/assets/bf6e5e3a-78d9-4d30-8775-69e67ba4a491-CsoVCAi2.jpg" alt="Formal Dining room by Cornelian Executive Interiors" width="1200" height="1300" loading="lazy">
+          <figcaption class="cei-gallery__cap">
+            <span class="cei-gallery__name">Formal Dining</span>
+            <span class="cei-gallery__place">Location to be supplied by the studio</span>
+          </figcaption>
+        </figure>
+      </li>
+      <li class="cei-gallery__item">
+        <figure class="cei-gallery__figure">
+          <img class="cei-gallery__img" src="https://www.cornelianinteriors.com/assets/209d7641-b9c2-401b-9966-443604d2bce9-C6Zzg4Ud.jpg" alt="Sage Master Suite bedroom by Cornelian Executive Interiors" width="1200" height="900" loading="lazy">
+          <figcaption class="cei-gallery__cap">
+            <span class="cei-gallery__name">Sage Master Suite</span>
+            <span class="cei-gallery__place">Location to be supplied by the studio</span>
+          </figcaption>
+        </figure>
+      </li>
+      <li class="cei-gallery__item">
+        <figure class="cei-gallery__figure">
+          <img class="cei-gallery__img" src="https://www.cornelianinteriors.com/assets/a6dacc83-fab2-491d-8ad1-81b08ecad29b-CVMERY1C.jpg" alt="Ivory Master Suite bedroom by Cornelian Executive Interiors" width="1200" height="1500" loading="lazy">
+          <figcaption class="cei-gallery__cap">
+            <span class="cei-gallery__name">Ivory Master Suite</span>
+            <span class="cei-gallery__place">Location to be supplied by the studio</span>
+          </figcaption>
+        </figure>
+      </li>
+    </ul>
+
+    <a class="cei-gallery__link" href="/projects">View all projects</a>
+  </div>
+</section>
+<section class="trust-bar" aria-labelledby="trust-bar-title">
+  <div class="trust-bar__inner">
+    <div class="trust-bar__head">
+      <h2 class="trust-bar__title" id="trust-bar-title">Proof you can check</h2>
+      <p class="trust-bar__lead">Our work speaks through finished homes and the people who live in them. Where a client or certifying body has agreed to be named, their mark appears below.</p>
+    </div>
+    <ul class="trust-bar__row" tabindex="0" aria-label="Client and certification logos, swipe sideways to see more">
+      <li class="trust-bar__item">
+        <div class="trust-bar__placeholder">Client or certification logo to be supplied, with written permission to display.</div>
+      </li>
+      <li class="trust-bar__item">
+        <div class="trust-bar__placeholder">Client or certification logo to be supplied, with written permission to display.</div>
+      </li>
+      <li class="trust-bar__item">
+        <div class="trust-bar__placeholder">Client or certification logo to be supplied, with written permission to display.</div>
+      </li>
+      <li class="trust-bar__item">
+        <div class="trust-bar__placeholder">Client or certification logo to be supplied, with written permission to display.</div>
+      </li>
+    </ul>
+    <p class="trust-bar__note">Each logo will carry alt text naming the client or certification it represents. We show only marks we have permission to use.</p>
+    <ul class="trust-bar__values" aria-label="Our values">
+      <li>Trust</li>
+      <li>Transparency</li>
+      <li>Quality</li>
+      <li>Value</li>
+    </ul>
+  </div>
+</section>
+<section class="cta_band" aria-labelledby="cta_band_heading">
+  <div class="cta_band__inner">
+    <div class="cta_band__text">
+      <h2 class="cta_band__title" id="cta_band_heading">Have a Project in Mind?</h2>
+      <p class="cta_band__sentence">We would love to hear about your vision. Let's create something extraordinary together.</p>
+    </div>
+    <a class="cta_band__button" href="/contact">Get Free Consultation</a>
+  </div>
+</section>
+<footer class="cei-footer" aria-label="Site footer">
+  <div class="cei-footer__inner">
+    <div class="cei-footer__top">
+      <div class="cei-footer__brand">
+        <img src="https://www.cornelianinteriors.com/assets/logo-mark-BvKKd6rN.png" alt="Cornelian Executive Interiors" width="56" height="56">
+        <h2 class="cei-footer__title">Crafting Timeless Spaces with Modern Grace</h2>
+        <p class="cei-footer__lead">Transforming visions into luxurious realities since 2020. Trust, transparency, quality and value, from design to the last finish.</p>
+        <address class="cei-footer__address">
+          <p>Cornelian Executive Interiors</p>
+          <p><span class="cei-footer__placeholder">Studio street address, city and PIN code to be supplied by the business</span></p>
+          <p><span class="cei-footer__placeholder">Phone number to be supplied by the business</span></p>
+          <p><span class="cei-footer__placeholder">Email address to be supplied by the business</span></p>
+        </address>
+      </div>
+      <div class="cei-footer__groups">
+        <details class="cei-footer__group" open>
+          <summary><h3>Explore</h3></summary>
+          <ul class="cei-footer__list">
+            <li><a href="/">Home</a></li>
+            <li><a href="/projects">Projects</a></li>
+            <li><a href="/showcase">Showcase</a></li>
+            <li><a href="/services">Services</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/about">About</a></li>
+          </ul>
+        </details>
+        <details class="cei-footer__group" open>
+          <summary><h3>Our Work</h3></summary>
+          <ul class="cei-footer__list">
+            <li><a href="/projects/parx-laureate">Parx Laureate</a></li>
+            <li><a href="/projects/mahagun-mezzaria-1">Mahagun Mezzaria I</a></li>
+            <li><a href="/projects/mahagun-mezzaria-2">Mahagun Mezzaria II</a></li>
+            <li><a href="/custom-furniture">Consoles &amp; Cabinets</a></li>
+            <li><a href="/chiitra">CHIITRA</a></li>
+          </ul>
+        </details>
+        <details class="cei-footer__group" open>
+          <summary><h3>Contact</h3></summary>
+          <ul class="cei-footer__list">
+            <li><a href="/contact">Get Free Consultation</a></li>
+            <li><a href="/contact">Get in Touch</a></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+    <div class="cei-footer__bottom">
+      <p>&copy; 2026 Cornelian Executive Interiors. All rights reserved.</p>
+      <ul class="cei-footer__legal">
+        <li><a href="/privacy">Privacy Policy</a></li>
+        <li><a href="/terms">Terms of Use</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
