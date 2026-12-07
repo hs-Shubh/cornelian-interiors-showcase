@@ -1,0 +1,1978 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Cornelian Executive Interiors | Noida</title>
+<style>*,*::before,*::after{box-sizing:border-box}
+body{margin:0}
+img,svg,video{max-width:100%;height:auto;display:block}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important;scroll-behavior:auto !important}
+}
+.cei-nav {
+  position: relative;
+  width: 100%;
+  background: #1d1611;
+  color: #eee9e3;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+}
+
+.cei-nav__bar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #1d1611;
+  color: #eee9e3;
+  border-bottom: 1px solid rgba(238, 233, 227, 0.14);
+}
+
+.cei-nav__inner {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 18px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.cei-nav__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  color: #eee9e3;
+  text-decoration: none;
+}
+
+.cei-nav__logo {
+  display: block;
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.cei-nav__name {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.5rem;
+  line-height: 1.1;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  margin: 0;
+}
+
+.cei-nav__toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.cei-nav__burger {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  width: 48px;
+  height: 48px;
+  padding: 0 11px;
+  cursor: pointer;
+  border: 1px solid rgba(238, 233, 227, 0.4);
+}
+
+.cei-nav__burger span {
+  display: block;
+  height: 1px;
+  background: #eee9e3;
+  transition: transform 0.5s ease, opacity 0.4s ease;
+}
+
+.cei-nav__burger-text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.cei-nav__toggle:focus-visible + .cei-nav__burger {
+  outline: 2px solid #eee9e3;
+  outline-offset: 3px;
+}
+
+.cei-nav__toggle:checked + .cei-nav__burger span:nth-of-type(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+.cei-nav__toggle:checked + .cei-nav__burger span:nth-of-type(2) {
+  opacity: 0;
+}
+.cei-nav__toggle:checked + .cei-nav__burger span:nth-of-type(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.cei-nav__panel {
+  display: none;
+  background: #1d1611;
+  border-top: 1px solid rgba(238, 233, 227, 0.14);
+  padding: 12px 28px 28px;
+}
+
+.cei-nav__toggle:checked ~ .cei-nav__panel {
+  display: block;
+}
+
+.cei-nav__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.cei-nav__link {
+  display: block;
+  padding: 16px 0;
+  color: #eee9e3;
+  text-decoration: none;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid rgba(238, 233, 227, 0.14);
+}
+
+.cei-nav__link:hover {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.cei-nav__link:focus-visible,
+.cei-nav__brand:focus-visible,
+.cei-nav__cta:focus-visible {
+  outline: 2px solid #eee9e3;
+  outline-offset: 4px;
+}
+
+.cei-nav__link[aria-current="page"] {
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: #d4632b;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 8px;
+}
+
+.cei-nav__cta {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 15px 28px;
+  background: #eee9e3;
+  color: #1d1611;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  border: 1px solid #eee9e3;
+  transition: background 0.5s ease, color 0.5s ease;
+}
+
+.cei-nav__cta:hover {
+  background: #1d1611;
+  color: #eee9e3;
+}
+
+.cei-nav__intro {
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 72px 28px 80px;
+}
+
+.cei-nav__eyebrow {
+  margin: 0 0 20px;
+  font-size: 0.8rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #eee9e3;
+}
+
+.cei-nav__eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 36px;
+  height: 2px;
+  background: #d4632b;
+  vertical-align: middle;
+  margin-right: 14px;
+}
+
+.cei-nav__title {
+  margin: 0;
+  max-width: 14ch;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(3rem, 11vw, 5.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+  color: #eee9e3;
+}
+
+.cei-nav__lede {
+  margin: 28px 0 0;
+  max-width: 46ch;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  text-align: left;
+  color: #eee9e3;
+}
+
+@media (min-width: 960px) {
+  .cei-nav {
+    margin-bottom: 0;
+  }
+
+  .cei-nav__bar {
+    position: absolute;
+    left: 0;
+    right: 0;
+    background: transparent;
+    border-bottom-color: rgba(238, 233, 227, 0.2);
+    animation: cei-nav-solid linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0 480px;
+  }
+
+  .cei-nav__burger {
+    display: none;
+  }
+
+  .cei-nav__panel,
+  .cei-nav__toggle:checked ~ .cei-nav__panel {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    background: transparent;
+    border-top: 0;
+    padding: 0;
+  }
+
+  .cei-nav__inner {
+    padding: 22px 48px;
+  }
+
+  .cei-nav__list {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+  }
+
+  .cei-nav__link {
+    padding: 8px 0;
+    border-bottom: 0;
+    font-size: 0.9rem;
+  }
+
+  .cei-nav__cta {
+    margin-top: 0;
+    padding: 12px 22px;
+  }
+
+  .cei-nav__intro {
+    padding: 220px 48px 140px;
+  }
+
+  .cei-nav__reveal {
+    animation: cei-nav-rise 1.1s ease both;
+  }
+
+  .cei-nav__reveal--late {
+    animation-delay: 0.25s;
+  }
+}
+
+@keyframes cei-nav-solid {
+  from { background-color: rgba(29, 22, 17, 0); }
+  to { background-color: rgba(29, 22, 17, 1); }
+}
+
+@keyframes cei-nav-rise {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@supports not (animation-timeline: scroll()) {
+  @media (min-width: 960px) {
+    .cei-nav__bar {
+      background: #1d1611;
+      animation: none;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cei-nav__bar,
+  .cei-nav__reveal,
+  .cei-nav__reveal--late {
+    animation: none;
+  }
+  .cei-nav__burger span,
+  .cei-nav__cta {
+    transition: none;
+  }
+}
+.chx-hero {
+  position: relative;
+  background: #1d1611;
+  color: #eee9e3;
+  overflow: hidden;
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  isolation: isolate;
+}
+
+.chx-hero__stage {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  align-items: end;
+}
+
+.chx-hero__layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.chx-hero__layer--back {
+  z-index: 0;
+}
+
+.chx-hero__layer--mid {
+  z-index: 1;
+}
+
+.chx-hero__layer--front {
+  z-index: 2;
+}
+
+.chx-hero__room {
+  position: absolute;
+  left: 0;
+  top: -6%;
+  width: 100%;
+  height: 112%;
+  background: #1d1611;
+  display: grid;
+  place-items: center;
+}
+
+.chx-hero__room-frame {
+  width: min(44vw, 560px);
+  aspect-ratio: 4 / 5;
+  border: 1px solid #766a60;
+  background: #39322d;
+  display: grid;
+  place-items: center;
+  text-align: left;
+  padding: 2rem;
+  margin-left: auto;
+  margin-right: 10vw;
+  margin-top: -6vh;
+}
+
+.chx-hero__room-note {
+  margin: 0;
+  max-width: 24ch;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  letter-spacing: 0.04em;
+  color: #eee9e3;
+}
+
+.chx-hero__shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #1d1611 0%, rgba(29, 22, 17, 0.85) 38%, rgba(29, 22, 17, 0.1) 78%);
+}
+
+.chx-hero__line {
+  position: absolute;
+  left: 8vw;
+  top: 0;
+  width: 1px;
+  height: 100%;
+  background: #766a60;
+  opacity: 0.55;
+}
+
+.chx-hero__mark {
+  position: absolute;
+  right: 6vw;
+  bottom: 9vh;
+  width: 76px;
+  height: auto;
+  opacity: 0.9;
+}
+
+.chx-hero__content {
+  position: relative;
+  z-index: 3;
+  padding: 18vh 8vw 12vh 11vw;
+  max-width: 60rem;
+}
+
+.chx-hero__eyebrow {
+  margin: 0 0 2rem;
+  font-size: 0.8125rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #eee9e3;
+}
+
+.chx-hero__eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 3rem;
+  height: 1px;
+  background: #d4632b;
+  vertical-align: middle;
+  margin-right: 1rem;
+}
+
+.chx-hero__title {
+  margin: 0 0 2rem;
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  font-size: clamp(2.75rem, 7vw, 6rem);
+  line-height: 1.02;
+  letter-spacing: -0.01em;
+  color: #eee9e3;
+}
+
+.chx-hero__lead {
+  margin: 0 0 3rem;
+  max-width: 34rem;
+  font-size: 1.125rem;
+  line-height: 1.75;
+  color: #eee9e3;
+}
+
+.chx-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem 2.5rem;
+}
+
+.chx-hero__cta {
+  display: inline-block;
+  padding: 1.1rem 2.4rem;
+  background: #eee9e3;
+  color: #1d1611;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1px solid #eee9e3;
+  transition: background 0.5s ease, color 0.5s ease;
+}
+
+.chx-hero__cta:hover,
+.chx-hero__cta:focus-visible {
+  background: #1d1611;
+  color: #eee9e3;
+}
+
+.chx-hero__cta:focus-visible,
+.chx-hero__link:focus-visible {
+  outline: 2px solid #d4632b;
+  outline-offset: 4px;
+}
+
+.chx-hero__link {
+  color: #eee9e3;
+  font-size: 0.9375rem;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 1px;
+}
+
+.chx-hero__proof {
+  margin: 4.5rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2.5rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #eee9e3;
+}
+
+.chx-hero__reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  animation: chx-hero-rise 1.4s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+}
+
+.chx-hero__reveal--2 { animation-delay: 0.2s; }
+.chx-hero__reveal--3 { animation-delay: 0.4s; }
+.chx-hero__reveal--4 { animation-delay: 0.6s; }
+.chx-hero__reveal--5 { animation-delay: 0.8s; }
+
+@keyframes chx-hero-rise {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@supports (animation-timeline: scroll()) {
+  .chx-hero__layer--back .chx-hero__room {
+    animation: chx-hero-back linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0 100vh;
+  }
+  .chx-hero__layer--mid .chx-hero__line,
+  .chx-hero__layer--mid .chx-hero__room-frame {
+    animation: chx-hero-mid linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0 100vh;
+  }
+  .chx-hero__layer--front .chx-hero__mark {
+    animation: chx-hero-front linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0 100vh;
+  }
+}
+
+@keyframes chx-hero-back {
+  to { transform: translateY(6vh); }
+}
+
+@keyframes chx-hero-mid {
+  to { transform: translateY(14vh); }
+}
+
+@keyframes chx-hero-front {
+  to { transform: translateY(-12vh); }
+}
+
+@media (max-width: 720px) {
+  .chx-hero__layer--mid {
+    display: none;
+  }
+  .chx-hero__shade {
+    background: linear-gradient(0deg, #1d1611 0%, rgba(29, 22, 17, 0.88) 55%, rgba(29, 22, 17, 0.25) 100%);
+  }
+  .chx-hero__content {
+    padding: 22vh 1.75rem 8vh 1.75rem;
+  }
+  .chx-hero__room-frame {
+    width: 70vw;
+    margin: 0 auto;
+  }
+  .chx-hero__mark {
+    width: 52px;
+    right: 1.75rem;
+    bottom: 3vh;
+  }
+  @keyframes chx-hero-back {
+    to { transform: translateY(3vh); }
+  }
+  @keyframes chx-hero-front {
+    to { transform: translateY(-6vh); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chx-hero__reveal {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+  .chx-hero__layer .chx-hero__room,
+  .chx-hero__layer .chx-hero__line,
+  .chx-hero__layer .chx-hero__room-frame,
+  .chx-hero__layer .chx-hero__mark {
+    animation: none;
+  }
+  .chx-hero__cta {
+    transition: none;
+  }
+}
+.contact-form-section {
+  background: #eee9e3;
+  color: #1d1611;
+  font-family: "Plus Jakarta Sans", Arial, Helvetica, sans-serif;
+  padding: clamp(4rem, 9vw, 8rem) clamp(1.25rem, 6vw, 5rem);
+}
+
+.contact-form-section .contact-form-inner {
+  max-width: 72rem;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2.5rem, 6vw, 5rem);
+}
+
+@media (min-width: 60rem) {
+  .contact-form-section .contact-form-inner {
+    grid-template-columns: 5fr 7fr;
+    align-items: start;
+  }
+}
+
+.contact-form-section .contact-form-intro h2 {
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  line-height: 1.08;
+  margin: 0 0 1.5rem;
+  color: #1d1611;
+}
+
+.contact-form-section .contact-form-rule {
+  display: block;
+  width: 3.5rem;
+  height: 2px;
+  background: #d4632b;
+  margin: 0 0 1.75rem;
+}
+
+.contact-form-section .contact-form-intro p {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  margin: 0 0 1.25rem;
+  max-width: 30rem;
+  color: #1d1611;
+}
+
+.contact-form-section .contact-form-direct {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #1d1611;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.contact-form-section .contact-form-direct a {
+  color: #1d1611;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+  overflow-wrap: anywhere;
+}
+
+.contact-form-section .contact-form-direct a:hover,
+.contact-form-section .contact-form-direct a:focus-visible {
+  text-decoration-thickness: 2px;
+}
+
+.contact-form-section .contact-form-panel {
+  background: #ede7de;
+  padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.contact-form-section .contact-form-panel h3 {
+  font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  font-weight: 500;
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  margin: 0 0 1.75rem;
+  color: #1d1611;
+}
+
+.contact-form-section .contact-form-field {
+  margin: 0 0 1.5rem;
+}
+
+.contact-form-section .contact-form-field label {
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+  color: #1d1611;
+}
+
+.contact-form-section .contact-form-optional {
+  font-weight: 400;
+}
+
+.contact-form-section .contact-form-field input,
+.contact-form-section .contact-form-field textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 3.5rem;
+  padding: 0.875rem 1rem;
+  font-family: "Plus Jakarta Sans", Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #1d1611;
+  background: #ffffff;
+  border: 1px solid #1d1611;
+  border-radius: 0;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.contact-form-section .contact-form-field textarea {
+  min-height: 9rem;
+  resize: vertical;
+}
+
+.contact-form-section .contact-form-field input:focus-visible,
+.contact-form-section .contact-form-field textarea:focus-visible,
+.contact-form-section .contact-form-submit:focus-visible {
+  outline: 3px solid #1d1611;
+  outline-offset: 3px;
+}
+
+.contact-form-section .contact-form-submit {
+  display: inline-block;
+  min-height: 3.5rem;
+  width: 100%;
+  padding: 1rem 2.5rem;
+  font-family: "Plus Jakarta Sans", Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #eee9e3;
+  background: #1d1611;
+  border: 1px solid #1d1611;
+  border-radius: 0;
+  cursor: pointer;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.contact-form-section .contact-form-submit:hover {
+  background: #000000;
+  color: #ffffff;
+}
+
+@media (min-width: 40rem) {
+  .contact-form-section .contact-form-submit {
+    width: auto;
+  }
+}
+
+.contact-form-section .contact-form-note {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  margin: 1.25rem 0 0;
+  color: #1d1611;
+}
+
+.contact-form-section .contact-form-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .contact-form-section .contact-form-intro,
+  .contact-form-section .contact-form-panel {
+    animation: contact-form-reveal 1.1s ease both;
+  }
+  .contact-form-section .contact-form-panel {
+    animation-delay: 0.2s;
+  }
+}
+
+@keyframes contact-form-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.map-locations {
+  background: #eee9e3;
+  color: #1d1611;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  padding: clamp(4rem, 9vw, 9rem) clamp(1.5rem, 6vw, 6rem);
+}
+.map-locations .map-locations__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.map-locations .map-locations__head {
+  max-width: 38rem;
+  margin-bottom: clamp(2.5rem, 5vw, 4.5rem);
+}
+.map-locations .map-locations__eyebrow {
+  font-size: 0.8125rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin: 0 0 1.25rem;
+  padding-left: 2.75rem;
+  position: relative;
+}
+.map-locations .map-locations__eyebrow::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 2rem;
+  height: 2px;
+  background: #d4632b;
+}
+.map-locations .map-locations__title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  line-height: 1.08;
+  margin: 0 0 1.25rem;
+  color: #1d1611;
+}
+.map-locations .map-locations__lede {
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  margin: 0;
+}
+.map-locations .map-locations__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: stretch;
+}
+.map-locations .map-locations__map {
+  position: relative;
+  min-height: 26rem;
+  background: #ede7de;
+  border: 1px solid #1d1611;
+  overflow: hidden;
+}
+.map-locations .map-locations__frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  filter: sepia(0.25) saturate(0.7) contrast(0.95);
+}
+.map-locations .map-locations__tap {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: none;
+}
+.map-locations .map-locations__details {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.map-locations .map-locations__block-title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  font-size: 1.625rem;
+  line-height: 1.2;
+  margin: 0 0 0.75rem;
+  color: #1d1611;
+}
+.map-locations .map-locations__address {
+  font-style: normal;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+.map-locations .map-locations__hours {
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 1.5rem;
+  row-gap: 0.5rem;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+.map-locations .map-locations__hours dt {
+  font-weight: 600;
+}
+.map-locations .map-locations__hours dd {
+  margin: 0;
+}
+.map-locations .map-locations__note {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  margin: 0.75rem 0 0;
+  padding: 0.75rem 1rem;
+  background: #ede7de;
+  color: #1d1611;
+}
+.map-locations .map-locations__contact {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 1.0625rem;
+  line-height: 1.9;
+}
+.map-locations .map-locations__link {
+  color: #1d1611;
+  text-decoration: underline;
+  text-decoration-color: #d4632b;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.3em;
+}
+.map-locations .map-locations__link:hover {
+  text-decoration-thickness: 3px;
+}
+.map-locations .map-locations__btn {
+  display: inline-block;
+  align-self: flex-start;
+  background: #1d1611;
+  color: #eee9e3;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  padding: 1rem 2rem;
+  border: 1px solid #1d1611;
+  transition: background 0.5s ease, color 0.5s ease;
+}
+.map-locations .map-locations__btn:hover {
+  background: #eee9e3;
+  color: #1d1611;
+}
+.map-locations .map-locations__link:focus-visible,
+.map-locations .map-locations__btn:focus-visible,
+.map-locations .map-locations__tap:focus-visible {
+  outline: 3px solid #1d1611;
+  outline-offset: 4px;
+}
+.map-locations .map-locations__reveal {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .map-locations .map-locations__reveal {
+      animation: map-locations-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 45%;
+    }
+    @keyframes map-locations-rise {
+      from { opacity: 0; transform: translateY(2.5rem); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  }
+}
+@media (max-width: 52rem) {
+  .map-locations .map-locations__grid {
+    grid-template-columns: 1fr;
+  }
+  .map-locations .map-locations__map {
+    min-height: 20rem;
+    order: -1;
+  }
+  .map-locations .map-locations__tap {
+    display: block;
+  }
+  .map-locations .map-locations__btn {
+    align-self: stretch;
+    text-align: center;
+  }
+}
+.cei-faq {
+  background: #eee9e3;
+  color: #1d1611;
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  padding: clamp(4rem, 9vw, 8rem) clamp(1.25rem, 6vw, 5rem);
+}
+.cei-faq__inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 5vw, 4rem);
+}
+.cei-faq__intro {
+  max-width: 34rem;
+}
+.cei-faq__eyebrow {
+  margin: 0 0 1.25rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #1d1611;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+.cei-faq__eyebrow::before {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  height: 2px;
+  background: #d4632b;
+}
+.cei-faq__title {
+  margin: 0 0 1.25rem;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 500;
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  line-height: 1.08;
+  color: #1d1611;
+}
+.cei-faq__lede {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #1d1611;
+}
+.cei-faq__lede a {
+  color: #1d1611;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+.cei-faq__lede a:hover,
+.cei-faq__lede a:focus-visible {
+  text-decoration-thickness: 2px;
+}
+.cei-faq__list {
+  border-top: 1px solid #1d1611;
+}
+.cei-faq__item {
+  border-bottom: 1px solid #1d1611;
+}
+.cei-faq__q {
+  margin: 0;
+  font-size: inherit;
+}
+.cei-faq__btn {
+  all: unset;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 4.5rem;
+  padding: 1.25rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  cursor: pointer;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(1.3rem, 2.6vw, 1.75rem);
+  line-height: 1.25;
+  font-weight: 500;
+  color: #1d1611;
+}
+.cei-faq__btn:focus-visible {
+  outline: 2px solid #1d1611;
+  outline-offset: 4px;
+}
+.cei-faq__icon {
+  position: relative;
+  flex: 0 0 1.5rem;
+  width: 1.5rem;
+  height: 1.5rem;
+}
+.cei-faq__icon::before,
+.cei-faq__icon::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1.1rem;
+  height: 2px;
+  background: #1d1611;
+  transform: translate(-50%, -50%);
+  transition: transform 0.6s ease;
+}
+.cei-faq__icon::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+.cei-faq__btn[aria-expanded="true"] .cei-faq__icon::after {
+  transform: translate(-50%, -50%) rotate(0deg);
+}
+.cei-faq__panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.7s ease;
+}
+.cei-faq__panel[data-open="true"] {
+  grid-template-rows: 1fr;
+}
+.cei-faq__panel-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+.cei-faq__panel-inner p {
+  margin: 0;
+  padding: 0 0 1.75rem;
+  max-width: 38rem;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #1d1611;
+}
+.cei-faq__panel-inner p + p {
+  padding-top: 0;
+  margin-top: -0.75rem;
+}
+.cei-faq__panel-inner a {
+  color: #1d1611;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.cei-faq__cta {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 1.1rem 2rem;
+  background: #1d1611;
+  color: #eee9e3;
+  font-size: 0.85rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 3px solid #d4632b;
+  transition: background 0.5s ease;
+}
+.cei-faq__cta:hover {
+  background: #000000;
+  color: #eee9e3;
+}
+.cei-faq__cta:focus-visible {
+  outline: 2px solid #1d1611;
+  outline-offset: 4px;
+}
+@media (min-width: 62rem) {
+  .cei-faq__inner {
+    grid-template-columns: 5fr 7fr;
+    align-items: start;
+  }
+  .cei-faq__intro {
+    position: sticky;
+    top: 3rem;
+  }
+}
+@media (max-width: 40rem) {
+  .cei-faq__btn {
+    min-height: 5rem;
+  }
+  .cei-faq__cta {
+    display: block;
+    text-align: center;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cei-faq__panel,
+  .cei-faq__icon::before,
+  .cei-faq__icon::after,
+  .cei-faq__cta {
+    transition: none;
+  }
+}
+.whatsapp_bar {
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  z-index: 50;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: #eee9e3;
+  max-width: calc(100vw - 40px);
+}
+.whatsapp_bar__link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 22px 12px 12px;
+  background: #1d1611;
+  color: #eee9e3;
+  text-decoration: none;
+  border-radius: 999px;
+  border: 1px solid #766a60;
+  box-shadow: 0 10px 30px rgba(29, 22, 17, 0.28);
+  transform: translateY(0);
+  opacity: 1;
+  transition: background-color 0.5s ease, transform 0.5s ease;
+  animation: whatsapp_bar_rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) 1.2s both;
+}
+.whatsapp_bar__link:hover {
+  background: #39322d;
+  transform: translateY(-2px);
+}
+.whatsapp_bar__link:focus-visible {
+  outline: 2px solid #eee9e3;
+  outline-offset: 3px;
+}
+.whatsapp_bar__mark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border-radius: 50%;
+  background: #ede7de;
+}
+.whatsapp_bar__mark img {
+  display: block;
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+.whatsapp_bar__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+.whatsapp_bar__title {
+  margin: 0;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: #eee9e3;
+}
+.whatsapp_bar__number {
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  color: #eee9e3;
+}
+@keyframes whatsapp_bar_rise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (max-width: 600px) {
+  .whatsapp_bar {
+    right: 14px;
+    bottom: 18px;
+  }
+  .whatsapp_bar__link {
+    padding: 10px 18px 10px 10px;
+    gap: 12px;
+  }
+  .whatsapp_bar__number {
+    font-size: 0.8rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp_bar__link {
+    animation: none;
+    transition: none;
+  }
+}
+.cei-footer {
+  background: #1d1611;
+  color: #eee9e3;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  padding: 96px 6vw 40px;
+  position: relative;
+}
+.cei-footer *,
+.cei-footer *::before,
+.cei-footer *::after {
+  box-sizing: border-box;
+}
+.cei-footer__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.cei-footer__top {
+  display: grid;
+  grid-template-columns: 1.1fr 2fr;
+  gap: 80px;
+  padding-bottom: 72px;
+  border-bottom: 1px solid rgba(238, 233, 227, 0.22);
+}
+.cei-footer__brand {
+  max-width: 380px;
+}
+.cei-footer__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  color: #eee9e3;
+  text-decoration: none;
+}
+.cei-footer__logo img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  display: block;
+}
+.cei-footer__wordmark {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.6rem;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+}
+.cei-footer__tagline {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 2rem;
+  line-height: 1.2;
+  margin: 40px 0 16px;
+  font-weight: 500;
+  color: #eee9e3;
+}
+.cei-footer__lede {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  margin: 0;
+  color: #eee9e3;
+}
+.cei-footer__values {
+  margin: 28px 0 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #eee9e3;
+}
+.cei-footer__groups {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+.cei-footer__group-title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin: 0 0 24px;
+  color: #eee9e3;
+}
+.cei-footer__btn {
+  all: unset;
+  display: block;
+  width: 100%;
+  cursor: default;
+  font: inherit;
+  color: inherit;
+}
+.cei-footer__btn-icon {
+  display: none;
+}
+.cei-footer__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+.cei-footer__list a,
+.cei-footer__legal a {
+  color: #eee9e3;
+  text-decoration: none;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  background-image: linear-gradient(#d4632b, #d4632b);
+  background-size: 0 1px;
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  padding-bottom: 2px;
+  transition: background-size 0.5s ease;
+}
+.cei-footer__list a:hover,
+.cei-footer__list a:focus-visible,
+.cei-footer__legal a:hover,
+.cei-footer__legal a:focus-visible {
+  background-size: 100% 1px;
+}
+.cei-footer a:focus-visible,
+.cei-footer__btn:focus-visible {
+  outline: 2px solid #eee9e3;
+  outline-offset: 4px;
+}
+.cei-footer__address {
+  font-style: normal;
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: #eee9e3;
+}
+.cei-footer__address p {
+  margin: 0 0 14px;
+}
+.cei-footer__note {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: #eee9e3;
+  border-left: 1px solid #d4632b;
+  padding-left: 14px;
+}
+.cei-footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 32px;
+  padding-top: 32px;
+  flex-wrap: wrap;
+}
+.cei-footer__copy {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: #eee9e3;
+}
+.cei-footer__legal {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+.cei-footer__legal a {
+  font-size: 0.85rem;
+}
+
+/* Calm reveal, with a still fallback */
+@media (prefers-reduced-motion: no-preference) {
+  .cei-footer__brand,
+  .cei-footer__group {
+    animation: cei-footer-rise 1s cubic-bezier(0.22, 0.61, 0.36, 1) both;
+  }
+  .cei-footer__group:nth-child(2) { animation-delay: 0.12s; }
+  .cei-footer__group:nth-child(3) { animation-delay: 0.24s; }
+}
+@keyframes cei-footer-rise {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 960px) {
+  .cei-footer__top {
+    grid-template-columns: 1fr;
+    gap: 56px;
+  }
+}
+
+@media (max-width: 720px) {
+  .cei-footer {
+    padding: 72px 6vw 32px;
+  }
+  .cei-footer__top {
+    padding-bottom: 48px;
+    gap: 48px;
+  }
+  .cei-footer__groups {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .cei-footer__group {
+    border-top: 1px solid rgba(238, 233, 227, 0.22);
+  }
+  .cei-footer__group:last-child {
+    border-bottom: 1px solid rgba(238, 233, 227, 0.22);
+  }
+  .cei-footer__group-title {
+    margin: 0;
+  }
+  .cei-footer__btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    padding: 22px 0;
+  }
+  .cei-footer__btn-icon {
+    display: block;
+    width: 14px;
+    height: 14px;
+    position: relative;
+    flex-shrink: 0;
+  }
+  .cei-footer__btn-icon::before,
+  .cei-footer__btn-icon::after {
+    content: "";
+    position: absolute;
+    background: #eee9e3;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    transition: transform 0.4s ease;
+  }
+  .cei-footer__btn-icon::after {
+    transform: rotate(90deg);
+  }
+  .cei-footer__btn[aria-expanded="true"] .cei-footer__btn-icon::after {
+    transform: rotate(0deg);
+  }
+  .cei-footer__panel {
+    padding-bottom: 28px;
+  }
+  .cei-footer__panel[hidden] {
+    display: none;
+  }
+  .cei-footer__bottom {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+/* Without scripting the groups stay open on every screen size */
+@media (max-width: 720px) {
+  .cei-footer:not(.cei-footer--js) .cei-footer__panel[hidden] {
+    display: block;
+  }
+  .cei-footer:not(.cei-footer--js) .cei-footer__btn-icon {
+    display: none;
+  }
+  .cei-footer:not(.cei-footer--js) .cei-footer__btn {
+    cursor: default;
+    padding: 22px 0 0;
+  }
+}</style>
+</head>
+<body>
+<header class="cei-nav">
+  <div class="cei-nav__bar">
+    <div class="cei-nav__inner">
+      <a class="cei-nav__brand" href="/">
+        <img class="cei-nav__logo" src="https://www.cornelianinteriors.com/assets/logo-mark-BvKKd6rN.png" alt="Cornelian Executive Interiors" width="44" height="44">
+        <span class="cei-nav__name">Cornelian Executive Interiors</span>
+      </a>
+      <input class="cei-nav__toggle" type="checkbox" id="cei-nav-toggle">
+      <label class="cei-nav__burger" for="cei-nav-toggle">
+        <span></span><span></span><span></span>
+        <span class="cei-nav__burger-text">Menu</span>
+      </label>
+      <nav class="cei-nav__panel" aria-label="Main">
+        <ul class="cei-nav__list">
+          <li><a class="cei-nav__link" href="/">Home</a></li>
+          <li><a class="cei-nav__link" href="/projects">Projects</a></li>
+          <li><a class="cei-nav__link" href="/showcase">Showcase</a></li>
+          <li><a class="cei-nav__link" href="/services">Services</a></li>
+          <li><a class="cei-nav__link" href="/blog">Blog</a></li>
+          <li><a class="cei-nav__link" href="/about">About</a></li>
+          <li><a class="cei-nav__link" href="/custom-furniture">Consoles &amp; Cabinets</a></li>
+          <li><a class="cei-nav__link" href="/chiitra">CHIITRA</a></li>
+          <li><a class="cei-nav__link" href="/contact" aria-current="page">Contact</a></li>
+        </ul>
+        <a class="cei-nav__cta" href="/contact">Get Consultation</a>
+      </nav>
+    </div>
+  </div>
+  <div class="cei-nav__intro">
+    <p class="cei-nav__eyebrow cei-nav__reveal">Contact Us</p>
+    <h1 class="cei-nav__title cei-nav__reveal cei-nav__reveal--late">Let's Start a Conversation</h1>
+    <p class="cei-nav__lede cei-nav__reveal cei-nav__reveal--late">Every great space begins with a dialogue. Reach out to discuss your vision, and let us show you how we can transform it into reality.</p>
+  </div>
+</header>
+<section class="chx-hero" aria-labelledby="chx-hero-title">
+  <div class="chx-hero__stage">
+    <div class="chx-hero__layer chx-hero__layer--back" aria-hidden="true">
+      <div class="chx-hero__room">
+        <div class="chx-hero__room-frame">
+          <p class="chx-hero__room-note">Placeholder: the studio supplies one finished room from its own portfolio here, full bleed, warm grade, with project name and city.</p>
+        </div>
+      </div>
+      <div class="chx-hero__shade"></div>
+    </div>
+    <div class="chx-hero__layer chx-hero__layer--mid" aria-hidden="true">
+      <span class="chx-hero__line"></span>
+    </div>
+    <div class="chx-hero__layer chx-hero__layer--front" aria-hidden="true">
+      <img class="chx-hero__mark" src="https://www.cornelianinteriors.com/assets/logo-mark-BvKKd6rN.png" alt="" width="76" height="76">
+    </div>
+    <div class="chx-hero__content">
+      <p class="chx-hero__eyebrow chx-hero__reveal">Interior design and build, Noida</p>
+      <h1 class="chx-hero__title chx-hero__reveal chx-hero__reveal--2" id="chx-hero-title">Timeless spaces, crafted with modern grace.</h1>
+      <p class="chx-hero__lead chx-hero__reveal chx-hero__reveal--3">For homeowners and developers planning a full fit out. We design and build your space from start to finish, shaped around your size and your style.</p>
+      <div class="chx-hero__actions chx-hero__reveal chx-hero__reveal--4">
+        <a class="chx-hero__cta" href="/contact">Get Free Consultation</a>
+        <a class="chx-hero__link" href="/projects">See our projects</a>
+      </div>
+      <ul class="chx-hero__proof chx-hero__reveal chx-hero__reveal--5">
+        <li>Trust</li>
+        <li>Transparency</li>
+        <li>Quality</li>
+        <li>Value</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="contact-form-section" id="contact-form" aria-labelledby="contact-form-heading">
+  <div class="contact-form-inner">
+    <div class="contact-form-intro">
+      <h2 id="contact-form-heading">Let's start a conversation</h2>
+      <span class="contact-form-rule" aria-hidden="true"></span>
+      <p>Every great space begins with a dialogue. Tell us a little about your vision and we will reply personally.</p>
+      <p>We handle design and build from start to finish, so one conversation is all it takes to begin.</p>
+      <div class="contact-form-direct">
+        <p>Prefer to write directly?<br>
+        <a href="mailto:cornelianexecutiveinteriors@gmail.com">cornelianexecutiveinteriors@gmail.com</a><br>
+        <a href="tel:+919720130734">+91 97201 30734</a></p>
+      </div>
+    </div>
+
+    <div class="contact-form-panel">
+      <h3>Send us a message</h3>
+      <form action="mailto:cornelianexecutiveinteriors@gmail.com" method="post" enctype="text/plain">
+        <div class="contact-form-field">
+          <label for="contact-form-name">Your name</label>
+          <input type="text" id="contact-form-name" name="name" autocomplete="name" required>
+        </div>
+
+        <div class="contact-form-field">
+          <label for="contact-form-email">Email address</label>
+          <input type="email" id="contact-form-email" name="email" autocomplete="email" inputmode="email" required>
+        </div>
+
+        <div class="contact-form-field">
+          <label for="contact-form-phone">Phone number <span class="contact-form-optional">(optional)</span></label>
+          <input type="tel" id="contact-form-phone" name="phone" autocomplete="tel" inputmode="tel">
+        </div>
+
+        <div class="contact-form-field">
+          <label for="contact-form-message">Tell us about your space</label>
+          <textarea id="contact-form-message" name="message" rows="5" required></textarea>
+        </div>
+
+        <button type="submit" class="contact-form-submit">Send message</button>
+        <p class="contact-form-note">We use your details only to reply to this message.</p>
+      </form>
+    </div>
+  </div>
+</section>
+<section class="map-locations" id="find-us" aria-labelledby="map-locations-title">
+  <div class="map-locations__inner">
+    <header class="map-locations__head map-locations__reveal">
+      <p class="map-locations__eyebrow">Visit the studio</p>
+      <h2 class="map-locations__title" id="map-locations-title">Find us in Noida</h2>
+      <p class="map-locations__lede">Come and see materials and finishes in person. Tell us your size and your style, and we will plan the visit around you.</p>
+    </header>
+
+    <div class="map-locations__grid">
+      <div class="map-locations__map map-locations__reveal">
+        <iframe class="map-locations__frame" title="Map showing the Cornelian Executive Interiors studio in Noida" src="https://www.google.com/maps?q=Cornelian+Executive+Interiors+Noida&amp;output=embed" width="800" height="600" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <a class="map-locations__tap" href="https://www.google.com/maps/search/?api=1&amp;query=Cornelian+Executive+Interiors+Noida"><span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;">Open directions to Cornelian Executive Interiors in Google Maps</span></a>
+      </div>
+
+      <div class="map-locations__details map-locations__reveal">
+        <div>
+          <h3 class="map-locations__block-title">Address</h3>
+          <address class="map-locations__address">
+            Cornelian Executive Interiors<br>
+            [Studio street address to be supplied by the business]<br>
+            Noida, Uttar Pradesh, India
+          </address>
+        </div>
+
+        <div>
+          <h3 class="map-locations__block-title">Studio hours</h3>
+          <dl class="map-locations__hours">
+            <dt>Monday to Saturday</dt>
+            <dd>[Opening hours to be supplied by the business]</dd>
+            <dt>Sunday</dt>
+            <dd>[To be supplied by the business]</dd>
+          </dl>
+          <p class="map-locations__note">The business needs to confirm the street address and hours before this goes live.</p>
+        </div>
+
+        <div>
+          <h3 class="map-locations__block-title">Reach us</h3>
+          <ul class="map-locations__contact">
+            <li><a class="map-locations__link" href="tel:+919720130734">+91 97201 30734</a></li>
+            <li><a class="map-locations__link" href="mailto:cornelianexecutiveinteriors@gmail.com">cornelianexecutiveinteriors@gmail.com</a></li>
+          </ul>
+        </div>
+
+        <a class="map-locations__btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Cornelian+Executive+Interiors+Noida">Get directions</a>
+      </div>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Cornelian Executive Interiors",
+    "description": "Interior design and architecture studio handling design and build from start to finish.",
+    "url": "https://www.cornelianinteriors.com/",
+    "telephone": "+919720130734",
+    "email": "cornelianexecutiveinteriors@gmail.com",
+    "image": "https://www.cornelianinteriors.com/assets/logo-mark-BvKKd6rN.png",
+    "foundingDate": "2020",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Noida",
+      "addressRegion": "Uttar Pradesh",
+      "addressCountry": "IN"
+    },
+    "sameAs": ["https://instagram.com/world_cornelian"]
+  }
+  </script>
+</section>
+<section class="cei-faq" aria-labelledby="cei-faq-title">
+  <div class="cei-faq__inner">
+    <div class="cei-faq__intro">
+      <p class="cei-faq__eyebrow">Before you write</p>
+      <h2 class="cei-faq__title" id="cei-faq-title">Questions we are often asked</h2>
+      <p class="cei-faq__lede">A full fit out is a large decision, and you should not have to guess at the answers. If yours is not here, write to us at <a href="mailto:cornelianexecutiveinteriors@gmail.com">cornelianexecutiveinteriors@gmail.com</a> or call <a href="tel:+919720130734">+91 97201 30734</a>.</p>
+      <a class="cei-faq__cta" href="/contact">Get Free Consultation</a>
+    </div>
+
+    <div class="cei-faq__list" data-cei-faq>
+      <div class="cei-faq__item">
+        <h3 class="cei-faq__q">
+          <button class="cei-faq__btn" type="button" id="cei-faq-q1" aria-expanded="false" aria-controls="cei-faq-a1">
+            <span>Do you handle both design and build?</span>
+            <span class="cei-faq__icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="cei-faq__panel" id="cei-faq-a1" role="region" aria-labelledby="cei-faq-q1" data-open="false">
+          <div class="cei-faq__panel-inner">
+            <p>Yes. We design your space and we build it, from the first conversation to the finished room. You deal with one studio, not a chain of separate contractors.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cei-faq__item">
+        <h3 class="cei-faq__q">
+          <button class="cei-faq__btn" type="button" id="cei-faq-q2" aria-expanded="false" aria-controls="cei-faq-a2">
+            <span>I only have an idea. Can I still get in touch?</span>
+            <span class="cei-faq__icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="cei-faq__panel" id="cei-faq-a2" role="region" aria-labelledby="cei-faq-q2" data-open="false">
+          <div class="cei-faq__panel-inner">
+            <p>Of course. Many conversations begin with a rough vision and a few questions. Every good space starts with a dialogue, so reach out and we will talk it through with you.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cei-faq__item">
+        <h3 class="cei-faq__q">
+          <button class="cei-faq__btn" type="button" id="cei-faq-q3" aria-expanded="false" aria-controls="cei-faq-a3">
+            <span>How much will my project cost?</span>
+            <span class="cei-faq__icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="cei-faq__panel" id="cei-faq-a3" role="region" aria-labelledby="cei-faq-q3" data-open="false">
+          <div class="cei-faq__panel-inner">
+            <p>The cost depends on your size, your style and the materials you choose. We share a clear, item wise quote so you can see where every part of the budget goes before you commit. Studio to confirm: a typical range for common project sizes.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cei-faq__item">
+        <h3 class="cei-faq__q">
+          <button class="cei-faq__btn" type="button" id="cei-faq-q4" aria-expanded="false" aria-controls="cei-faq-a4">
+            <span>How long does a full fit out take?</span>
+            <span class="cei-faq__icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="cei-faq__panel" id="cei-faq-a4" role="region" aria-labelledby="cei-faq-q4" data-open="false">
+          <div class="cei-faq__panel-inner">
+            <p>Timelines depend on the scale of the work. We set out the stages and dates at the start so you know what happens and when. Studio to confirm: typical timelines for a home and for a larger development.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cei-faq__item">
+        <h3 class="cei-faq__q">
+          <button class="cei-faq__btn" type="button" id="cei-faq-q5" aria-expanded="false" aria-controls="cei-faq-a5">
+            <span>Can I see finished work before I decide?</span>
+            <span class="cei-faq__icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="cei-faq__panel" id="cei-faq-a5" role="region" aria-labelledby="cei-faq-q5" data-open="false">
+          <div class="cei-faq__panel-inner">
+            <p>Yes. Browse our <a href="/projects">projects</a> and <a href="/showcase">showcase</a> to see completed spaces, then ask us about any of them when you get in touch.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cei-faq__item">
+        <h3 class="cei-faq__q">
+          <button class="cei-faq__btn" type="button" id="cei-faq-q6" aria-expanded="false" aria-controls="cei-faq-a6">
+            <span>Do you make custom furniture?</span>
+            <span class="cei-faq__icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="cei-faq__panel" id="cei-faq-a6" role="region" aria-labelledby="cei-faq-q6" data-open="false">
+          <div class="cei-faq__panel-inner">
+            <p>Yes. We craft consoles and cabinets made for your room, in finishes that match the rest of the design. See more on our <a href="/custom-furniture">Consoles and Cabinets</a> page.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you handle both design and build?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We design your space and we build it, from the first conversation to the finished room. You deal with one studio, not a chain of separate contractors."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "I only have an idea. Can I still get in touch?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Of course. Many conversations begin with a rough vision and a few questions. Every good space starts with a dialogue, so reach out and we will talk it through with you."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much will my project cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The cost depends on your size, your style and the materials you choose. We share a clear, item wise quote so you can see where every part of the budget goes before you commit."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does a full fit out take?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Timelines depend on the scale of the work. We set out the stages and dates at the start so you know what happens and when."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I see finished work before I decide?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Browse our projects and showcase to see completed spaces, then ask us about any of them when you get in touch."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you make custom furniture?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We craft consoles and cabinets made for your room, in finishes that match the rest of the design."
+        }
+      }
+    ]
+  }
+  </script>
+</section>
+<aside class="whatsapp_bar">
+  <a class="whatsapp_bar__link" href="tel:+919720130734">
+    <span class="whatsapp_bar__mark">
+      <img src="https://www.cornelianinteriors.com/assets/logo-mark-BvKKd6rN.png" alt="Cornelian Executive Interiors" width="26" height="26">
+    </span>
+    <span class="whatsapp_bar__text">
+      <h2 class="whatsapp_bar__title">Speak to our team</h2>
+      <span class="whatsapp_bar__number">Phone +91 97201 30734</span>
+    </span>
+  </a>
+</aside>
+<footer class="cei-footer" aria-labelledby="cei-footer-heading">
+  <div class="cei-footer__inner">
+    <div class="cei-footer__top">
+      <div class="cei-footer__brand">
+        <a class="cei-footer__logo" href="/">
+          <img src="https://www.cornelianinteriors.com/assets/logo-mark-BvKKd6rN.png" alt="Cornelian Executive Interiors" width="48" height="48">
+          <span class="cei-footer__wordmark">Cornelian Executive Interiors</span>
+        </a>
+        <h2 class="cei-footer__tagline" id="cei-footer-heading">Crafting Timeless Spaces with Modern Grace.</h2>
+        <p class="cei-footer__lede">Transforming visions into luxurious realities since 2020.</p>
+        <p class="cei-footer__values">Trust &bull; Transparency &bull; Quality &bull; Value</p>
+      </div>
+
+      <div class="cei-footer__groups">
+        <div class="cei-footer__group">
+          <h3 class="cei-footer__group-title">
+            <button class="cei-footer__btn" type="button" aria-expanded="true" aria-controls="cei-footer-panel-explore">
+              <span>Explore</span>
+              <span class="cei-footer__btn-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="cei-footer__panel" id="cei-footer-panel-explore">
+            <ul class="cei-footer__list">
+              <li><a href="/">Home</a></li>
+              <li><a href="/projects">Projects</a></li>
+              <li><a href="/showcase">Showcase</a></li>
+              <li><a href="/services">Services</a></li>
+              <li><a href="/blog">Blog</a></li>
+              <li><a href="/about">About</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cei-footer__group">
+          <h3 class="cei-footer__group-title">
+            <button class="cei-footer__btn" type="button" aria-expanded="true" aria-controls="cei-footer-panel-studio">
+              <span>Our work</span>
+              <span class="cei-footer__btn-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="cei-footer__panel" id="cei-footer-panel-studio">
+            <ul class="cei-footer__list">
+              <li><a href="/custom-furniture">Consoles &amp; Cabinets</a></li>
+              <li><a href="/chiitra">CHIITRA</a></li>
+              <li><a href="/contact">Get Free Consultation</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="cei-footer__group">
+          <h3 class="cei-footer__group-title">
+            <button class="cei-footer__btn" type="button" aria-expanded="true" aria-controls="cei-footer-panel-contact">
+              <span>Contact</span>
+              <span class="cei-footer__btn-icon" aria-hidden="true"></span>
+            </button>
+          </h3>
+          <div class="cei-footer__panel" id="cei-footer-panel-contact">
+            <address class="cei-footer__address">
+              <p>Noida, Uttar Pradesh, India</p>
+              <p class="cei-footer__note">Studio street address: to be supplied by Cornelian Executive Interiors.</p>
+              <ul class="cei-footer__list">
+                <li><a href="tel:+919720130734">Phone +91 97201 30734</a></li>
+                <li><a href="mailto:cornelianexecutiveinteriors@gmail.com">Email cornelianexecutiveinteriors@gmail.com</a></li>
+                <li><a href="https://instagram.com/world_cornelian">Instagram @world_cornelian</a></li>
+              </ul>
+            </address>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cei-footer__bottom">
+      <p class="cei-footer__copy">&copy; 2026 Cornelian Executive Interiors. All rights reserved.</p>
+      <ul class="cei-footer__legal">
+        <li><a href="/privacy">Privacy Policy</a></li>
+        <li><a href="/terms">Terms of Service</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var root = document.currentScript.parentNode;
+      var buttons = root.querySelectorAll(".cei-footer__btn");
+      var mq = window.matchMedia("(max-width: 720px)");
+      function sync() {
+        root.classList.add("cei-footer--js");
+        buttons.forEach(function (b) {
+          var panel = document.getElementById(b.getAttribute("aria-controls"));
+          if (mq.matches) {
+            b.setAttribute("aria-expanded", "false");
+            panel.hidden = true;
+          } else {
+            b.setAttribute("aria-expanded", "true");
+            panel.hidden = false;
+          }
+        });
+      }
+      buttons.forEach(function (b) {
+        b.addEventListener("click", function () {
+          if (!mq.matches) return;
+          var open = b.getAttribute("aria-expanded") === "true";
+          b.setAttribute("aria-expanded", open ? "false" : "true");
+          document.getElementById(b.getAttribute("aria-controls")).hidden = open;
+        });
+      });
+      sync();
+      mq.addEventListener("change", sync);
+    })();
+  </script>
+</footer>
+</body>
+</html>
