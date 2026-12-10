@@ -39,6 +39,7 @@ const Footer = () => {
                 { label: "Contact", path: "/contact" },
                 { label: "Custom Furniture", path: "/custom-furniture" },
                 { label: "CHIITRA", path: "/chiitra" },
+                { label: "Design Studio", path: "/design-studio" },
               ].map(({ label, path }) => (
                 <Link
                   key={path}
