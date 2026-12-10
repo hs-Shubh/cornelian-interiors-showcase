@@ -176,7 +176,13 @@ export function AngleCrossfade({
   if (reduce || !b) {
     return (
       <div className={cn("relative overflow-hidden", className)}>
-        <img src={a} alt={alt} className="h-full w-full object-cover" />
+        <img
+          src={a}
+          alt={alt}
+          loading="lazy"
+          decoding="async"
+          className="h-full w-full object-cover"
+        />
       </div>
     );
   }

@@ -13,7 +13,13 @@ const Footer = () => {
           {/* Brand */}
           <div className="lg:col-span-1">
             <Link to="/" className="flex items-center gap-3 mb-6">
-              <img src={logo} alt="Cornelian" className="h-12 w-12 object-contain invert" />
+              <img
+                src={logo}
+                alt="Cornelian"
+                loading="lazy"
+                decoding="async"
+                className="h-12 w-12 object-contain invert"
+              />
               <div>
                 <span className="font-heading text-xl tracking-wide text-cream">Cornelian</span>
                 <span className="block text-[10px] tracking-[0.15em] uppercase text-light-grey">
