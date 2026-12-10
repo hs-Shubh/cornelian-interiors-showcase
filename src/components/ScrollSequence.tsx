@@ -163,6 +163,8 @@ export function ScrollSequence({
         <img
           src={frameUrl(base, 1, pad, ext)}
           alt={alt}
+          loading="lazy"
+          decoding="async"
           className="absolute inset-0 h-full w-full object-cover"
         />
         {children && <div className="relative z-10 h-full">{children}</div>}
