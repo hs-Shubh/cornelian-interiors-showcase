@@ -64,6 +64,8 @@ const About = () => {
                 src={aboutBg}
                 alt="Cornelian Interiors"
                 className="w-full aspect-[3/4] object-cover"
+                loading="lazy"
+                decoding="async"
               />
             </div>
           </div>
@@ -126,7 +128,13 @@ const About = () => {
       {/* Philosophy */}
       <section className="relative py-32">
         <div className="absolute inset-0">
-          <img src={heroBg} alt="Philosophy" className="w-full h-full object-cover" />
+          <img
+            src={heroBg}
+            alt="Philosophy"
+            className="w-full h-full object-cover"
+            loading="lazy"
+            decoding="async"
+          />
           <div className="absolute inset-0 bg-charcoal/80" />
         </div>
         <div className="relative z-10 luxury-container text-center">
