@@ -26,6 +26,7 @@ export const routes: RouteRecord[] = [
               (await import("./data/projects")).projects.map((p) => `/projects/${p.slug}`),
           },
           { path: "services", lazy: page(() => import("./pages/Services")) },
+          { path: "faridabad", lazy: page(() => import("./pages/Faridabad")) },
           { path: "blog", lazy: page(() => import("./pages/Blog")) },
           {
             path: "blog/page/:page",
