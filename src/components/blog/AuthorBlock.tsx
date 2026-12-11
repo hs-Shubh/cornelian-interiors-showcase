@@ -9,7 +9,7 @@ function initials(name: string): string {
     .join("");
 }
 
-function Avatar({ author, size }: { author: BlogAuthor; size: number }) {
+function Avatar({ author, size, lazy = false }: { author: BlogAuthor; size: number; lazy?: boolean }) {
   if (author.headshot) {
     return (
       <img
@@ -17,6 +17,7 @@ function Avatar({ author, size }: { author: BlogAuthor; size: number }) {
         alt={`${author.name}, ${author.title} at Cornelian Executive Interiors`}
         width={size}
         height={size}
+        loading={lazy ? "lazy" : undefined}
         className="rounded-full object-cover flex-shrink-0"
         style={{ width: size, height: size }}
       />
@@ -52,7 +53,7 @@ export function AuthorBlock({ author }: { author: BlogAuthor }) {
 export function AuthorCard({ author }: { author: BlogAuthor }) {
   return (
     <section className="my-12 border border-hairline bg-secondary/50 p-6 md:p-8 flex flex-col sm:flex-row gap-6 items-start">
-      <Avatar author={author} size={72} />
+      <Avatar author={author} size={72} lazy />
       <div>
         <p className="luxury-label mb-1">About the author</p>
         <h3 className="font-heading text-xl font-semibold">{author.name}</h3>
