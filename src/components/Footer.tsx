@@ -39,6 +39,8 @@ const Footer = () => {
                 { label: "Contact", path: "/contact" },
                 { label: "Custom Furniture", path: "/custom-furniture" },
                 { label: "CHIITRA", path: "/chiitra" },
+                { label: "Design Studio", path: "/design-studio" },
+                { label: "Interior Designers in Faridabad", path: "/faridabad" },
               ].map(({ label, path }) => (
                 <Link
                   key={path}
@@ -55,13 +57,27 @@ const Footer = () => {
           <div>
             <h4 className="font-heading text-lg mb-6 text-cream">Services</h4>
             <nav className="flex flex-col gap-3">
-              {["Interior Designing", "Interior Construction", "Renovation Works", "Customized Furniture", "Home Automation"].map(
-                (item) => (
-                  <span key={item} className="text-sm text-light-grey">
-                    {item}
-                  </span>
-                )
-              )}
+              {/*
+                These were plain text, so every page in the site carried a link to the privacy
+                policy and none to the work being sold. Search engines pass weight along links, so
+                the privacy page ended up outranking every service and project page. They are links
+                now, pointing at the pages that describe the work.
+              */}
+              {[
+                { label: "Interior Designing", path: "/services" },
+                { label: "Interior Construction", path: "/services" },
+                { label: "Renovation Works", path: "/services" },
+                { label: "Customized Furniture", path: "/custom-furniture" },
+                { label: "Our Projects", path: "/projects" },
+              ].map(({ label, path }) => (
+                <Link
+                  key={label}
+                  to={path}
+                  className="text-sm text-light-grey hover:text-cream transition-colors duration-300"
+                >
+                  {label}
+                </Link>
+              ))}
             </nav>
           </div>
 

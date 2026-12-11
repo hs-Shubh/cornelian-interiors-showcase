@@ -42,6 +42,11 @@ export const ROUTE_SEO: Record<string, { title: string; description: string }> =
     title: "Design Your Cabinet | Custom Furniture Order | Cornelian Interiors",
     description: "Hassle-free custom furniture. Console & modular cabinets. Your size, your style. Upload reference images. Doorstep delivery in NCR.",
   },
+  "/faridabad": {
+    title: "Interior Designers in Faridabad | Cornelian Executive Interiors",
+    description:
+      "Interior designers based in Faridabad, Haryana. Corporate fit outs, turnkey homes and bespoke furniture across Faridabad, Ballabgarh and NCR. Call +91 97201 30734.",
+  },
   "/custom-furniture": {
     title: "Custom Furniture | Console & Cabinet | Cornelian Executive Interiors",
     description: "Bespoke console and modular cabinets. Your size, your style. Upload inspiration, choose dimensions and finish. Direct delivery in NCR.",
@@ -58,6 +63,7 @@ export function getSeoForPath(pathname: string): { title: string; description: s
   if (exact) return exact;
   if (normalized.startsWith("/projects/")) return ROUTE_SEO["/projects"];
   if (normalized.startsWith("/blog/")) return ROUTE_SEO["/blog"];
+  if (normalized.startsWith("/faridabad")) return ROUTE_SEO["/faridabad"];
   if (normalized.startsWith("/custom-furniture")) return ROUTE_SEO["/custom-furniture"];
   if (normalized.startsWith("/chiitra")) return ROUTE_SEO["/chiitra"];
   return { title: SEO_DEFAULTS.title, description: SEO_DEFAULTS.description };
