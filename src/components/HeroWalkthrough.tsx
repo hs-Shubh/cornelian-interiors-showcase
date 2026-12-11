@@ -68,12 +68,19 @@ export function HeroWalkthrough({
           aria-hidden
           tabIndex={-1}
         >
+          {/*
+            The browser picks, not JavaScript. This page is prerendered, so at build time there is no
+            window and the old check always fell through to the 720p file: every phone began
+            downloading 3.6 MB before any script could swap it for the 1.3 MB one. A media attribute
+            is read straight out of the HTML, so the right file is chosen on the first request.
+          */}
           {lightweight ? (
             <source src="/media/hero-walkthrough-480p.mp4" type="video/mp4" />
           ) : (
             <>
-              <source src="/media/hero-walkthrough-720p.webm" type="video/webm" />
-              <source src="/media/hero-walkthrough-720p.mp4" type="video/mp4" />
+              <source media="(max-width: 767px)" src="/media/hero-walkthrough-480p.mp4" type="video/mp4" />
+              <source media="(min-width: 768px)" src="/media/hero-walkthrough-720p.webm" type="video/webm" />
+              <source media="(min-width: 768px)" src="/media/hero-walkthrough-720p.mp4" type="video/mp4" />
             </>
           )}
         </video>
