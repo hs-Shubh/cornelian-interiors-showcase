@@ -15,24 +15,24 @@ export const ROUTE_SEO: Record<string, { title: string; description: string }> =
     description: "Luxury interior designers in Noida & NCR — turnkey interiors, bespoke furniture, modular kitchens & CHIITRA wall art. Book a free design consultation.",
   },
   "/projects": {
-    title: "Our Projects | Interior Design Portfolio | Cornelian Interiors Noida",
-    description: "Explore our portfolio of luxury residential and commercial interiors in Noida and Greater Noida. Interior design projects by Cornelian Executive Interiors.",
+    title: "Interior Design Projects in Noida & NCR | Cornelian Executive Interiors",
+    description: "See completed turnkey homes and corporate interiors across Noida, Greater Noida and Faridabad. Real projects, named materials, from design to handover.",
   },
   "/showcase": {
     title: "3D Walkthrough | Interior Design Showcase | Cornelian Interiors",
     description: "Take an immersive room-by-room 3D walkthrough of a signature Cornelian residence. Interior design & build in Noida, NCR by Cornelian Executive Interiors.",
   },
   "/services": {
-    title: "Interior Design & Build Services | Noida | Cornelian Interiors",
-    description: "Interior designing, construction, renovation, customized furniture, modular wardrobe & kitchen, home automation. Full-service interior design in Noida, NCR.",
+    title: "Corporate & Home Interior Services | Faridabad, Noida & NCR",
+    description: "Office fit outs, turnkey homes, renovation, modular kitchens and bespoke furniture. One team from drawings to handover across Faridabad, Noida and Delhi NCR.",
   },
   "/about": {
-    title: "About Us | Cornelian Executive Interiors | Noida",
-    description: "Founded 2020 in Noida. Trust, transparency, quality. Luxury interior design & build. Classical beauty meets modern living.",
+    title: "About Cornelian Executive Interiors | Faridabad, Haryana",
+    description: "Founded in 2020 by Vikas Pundir, Founder and Principal Designer. An interior design and build studio in Faridabad, working across Delhi NCR.",
   },
   "/contact": {
-    title: "Contact | Cornelian Executive Interiors | Noida",
-    description: "Get in touch with Cornelian Executive Interiors, Noida. Phone, email, Instagram. Start your interior design project across Delhi NCR.",
+    title: "Contact Cornelian Executive Interiors | Faridabad & NCR",
+    description: "Speak to the studio directly on +91 97201 30734, or send your plans. Interior design and build across Faridabad, Noida and Delhi NCR.",
   },
   "/blog": {
     title: "Interior Design Insights — Noida & NCR | Cornelian",

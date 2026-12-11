@@ -7,8 +7,6 @@ import type { BlogAuthor } from "./types";
  * the whole blog — the core of the Authority (E-E-A-T) signal.
  *
  * FOUNDER INPUT (one-line edits, do not block publishing the infrastructure):
- *   - `name`   : confirm the founder's full legal name (first name "Vikas" is
- *                known from the firm's own outreach; surname to be confirmed).
  *   - `headshot`: drop a square headshot at /public/team/ and set the path
  *                 here; until then an initials monogram renders and the Person
  *                 schema omits `image` (never points at a missing file).
@@ -17,14 +15,17 @@ import type { BlogAuthor } from "./types";
  */
 export const FOUNDER: BlogAuthor = {
   slug: "vikas-cornelian",
-  name: "Vikas",
+  name: "Vikas Pundir",
   title: "Founder & Principal Designer",
   bioShort:
     "Founder and Principal Designer at Cornelian Executive Interiors, specialising in turnkey residential interiors across Noida and NCR.",
   bioLong:
-    "Vikas is the Founder and Principal Designer at Cornelian Executive Interiors, a Noida-based interior design and build firm working across Delhi NCR since 2020. He leads the firm's turnkey practice — space planning, modular kitchens, bespoke joinery and the in-house CHIITRA wall-art studio — with a specification-first approach: naming the material grade, the hardware brand and the finish rather than selling a package. These articles draw on the firm's own site experience in Noida and Greater Noida apartments.",
+    "Vikas is the Founder and Principal Designer at Cornelian Executive Interiors, a Faridabad based interior design and build firm working across Delhi NCR since 2020. He leads the firm's turnkey practice — space planning, modular kitchens, bespoke joinery and the in-house CHIITRA wall-art studio — with a specification-first approach: naming the material grade, the hardware brand and the finish rather than selling a package. These articles draw on the firm's own site experience in Noida and Greater Noida apartments.",
   headshot: null,
-  url: "/about",
+  // The author's own page. This pointed at /about, which left the author page linked from nowhere in
+  // the HTML search engines read, and told them the author lived at a different address than the one
+  // in the sitemap. Google reports it as unknown, which is the consequence of both.
+  url: "/blog/author/vikas-cornelian",
   sameAs: [
     "https://www.instagram.com/world_cornelian",
   ],
