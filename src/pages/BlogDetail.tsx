@@ -103,6 +103,34 @@ const BlogDetail = () => {
                 <Clock size={14} aria-hidden /> {post.readingTimeMin} min read
               </span>
             </div>
+            {/* Key facts in table form so the dates can be quoted directly */}
+            <table className="sr-only">
+              <caption>Article facts</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Fact</th>
+                  <th scope="col">Value</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Published</th>
+                  <td>
+                    <time dateTime={post.datePublished}>{formatDate(post.datePublished)}</time>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Last updated</th>
+                  <td>
+                    <time dateTime={post.dateModified}>{formatDate(post.dateModified)}</time>
+                  </td>
+                </tr>
+                <tr>
+                  <th scope="row">Reading time</th>
+                  <td>{post.readingTimeMin} min read</td>
+                </tr>
+              </tbody>
+            </table>
           </div>
         </div>
 
@@ -151,7 +179,7 @@ const BlogDetail = () => {
             </nav>
           )}
 
-          {/* 9–11. Body */}
+          {/* 9 to 11. Body */}
           <div className="blog-body">
             <ContentBlocks blocks={post.body} />
           </div>
@@ -185,7 +213,7 @@ const BlogDetail = () => {
               Planning an interior in Noida or NCR?
             </h2>
             <p className="text-cream/80 mb-6 max-w-xl">
-              Get a free design consultation with Cornelian Executive Interiors — specification-first,
+              Get a free design consultation with Cornelian Executive Interiors, specification-first,
               turnkey, and built for Noida's real conditions.
             </p>
             <div className="flex flex-wrap gap-4">
