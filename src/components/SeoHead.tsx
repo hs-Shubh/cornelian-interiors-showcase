@@ -13,6 +13,25 @@ interface SeoHeadProps {
   nextUrl?: string;
 }
 
+/**
+ * Adds the schema.org context to anything we publish as structured data.
+ *
+ * Without this line Google reads the markup and then discards it, so the page gets no credit for
+ * data it is already carrying. Added here rather than at each call site so a page added later
+ * cannot forget it.
+ */
+function withSchemaContext<T>(data: T): T {
+  const add = (node: unknown): unknown => {
+    if (Array.isArray(node)) return node.map(add);
+    if (node && typeof node === "object") {
+      const o = node as Record<string, unknown>;
+      if (o["@type"] && !o["@context"]) return { "@context": "https://schema.org", ...o };
+    }
+    return node;
+  };
+  return add(data) as T;
+}
+
 export function SeoHead({
   title,
   description,
@@ -47,7 +66,7 @@ export function SeoHead({
       {nextUrl ? <link rel="next" href={nextUrl} /> : null}
       {jsonLd ? (
         <script type="application/ld+json">
-          {JSON.stringify(Array.isArray(jsonLd) ? jsonLd : jsonLd)}
+          {JSON.stringify(withSchemaContext(Array.isArray(jsonLd) ? jsonLd : jsonLd))}
         </script>
       ) : null}
     </Head>
