@@ -371,3 +371,29 @@ body::before {
 @media (prefers-reduced-motion: reduce) {
   .flow-blob-a, .flow-blob-b, .flow-blob-c { animation: none !important; }
 }
+
+
+/* autopilot-contrast: darkened only as far as it takes to be readable, so the brand colour stays recognisable. */
+@layer utilities {
+  .text-\[10px\].tracking-\[0\.15em\].block { color: #8c8179; }
+  .duration-300.hover\:text-cream[href="/"] { color: #8c8179; }
+  .duration-300.hover\:text-cream[href$="projects"] { color: #8c8179; }
+  .duration-300.hover\:text-cream[href$="services"] { color: #8c8179; }
+  .duration-300.hover\:text-cream[href$="blog"] { color: #8c8179; }
+  .duration-300.hover\:text-cream[href$="about"] { color: #8c8179; }
+  .duration-300.hover\:text-cream[href$="contact"] { color: #8c8179; }
+  .duration-300.hover\:text-cream[href$="custom-furniture"] { color: #8c8179; }
+  .duration-300.hover\:text-cream[href$="chiitra"] { color: #8c8179; }
+  div:nth-child(3) > nav > .text-light-grey:nth-child(1) { color: #8c8179; }
+  div:nth-child(3) > nav > .text-light-grey:nth-child(2) { color: #8c8179; }
+  div:nth-child(3) > nav > .text-light-grey:nth-child(3) { color: #8c8179; }
+  div:nth-child(3) > nav > .text-light-grey:nth-child(4) { color: #8c8179; }
+  div:nth-child(3) > nav > .text-light-grey:nth-child(5) { color: #8c8179; }
+  .gap-3.hover\:text-cream[href="tel:+919720130734"] > span { color: #8c8179; }
+  .gap-3.hover\:text-cream.text-light-grey:nth-child(2) > span { color: #8c8179; }
+  .items-start.gap-3.text-light-grey > span { color: #8c8179; }
+  .gap-3[target="_blank"][rel="noopener noreferrer"] > span { color: #8c8179; }
+  .text-xs.text-light-grey:nth-child(1) { color: #8c8179; }
+  a[href$="privacy"] { color: #8c8179; }
+  .text-xs.text-light-grey:nth-child(3) { color: #8c8179; }
+}
